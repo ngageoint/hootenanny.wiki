@@ -24,6 +24,8 @@ Hootenanny can be installed on both CentOS/RHEL 6.5 and Ubuntu 14.04 operating s
 ## Getting Started
 Once installed and configured, Hootenanny can be accessed from a browser by opening the application URL.  http://localhost:port/hootenanny-id
 
+![](https://cloud.githubusercontent.com/assets/7560096/11984226/6ed7b6ae-a96e-11e5-9470-dc1f987f0b7a.png)
+
 * Note that the specific port designation can be configured from either the Vagrantfile (if using Vagrant installation approach) or from the Tomcat/conf/server.xml file.  
 
 ## Hootenanny User Interface Guide

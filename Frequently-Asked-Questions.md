@@ -63,3 +63,35 @@ In general the time required to load data will depend on the file size of the so
 **Q: Please describe how attribute conflict detection is handled within Hootenanny?**
 
 We have built in conflict detection algorithms such that features with similar attributes/tags and geometry are either automatically merged or flagged for review  for the user to step through and validate iteratively based on the relationship of the attributes/tags within a known schema e.g. OSM, MGCP (Multinational Geospatial Co-Production Program), etc. In the case of POI conflation for example, if two POIs fall into a distance threshold (i.e. within 500m) and share common tags such as name, amenity, etc., they are flagged for review. The user then is presented each review in a pairwise manner and can decide to retain both features as separate, edit/delete either,  or merge them into a single feature. We can obviously provide more background as needed on this.
+
+**Q: Which OSM schema is the hoot schema extended from?**
+
+Its based on a subset of the public OSM database v0.6, available on openstreetmap.org (circa 2013) that has been customized with optimizations for performance that are specifically related to the way the database is accessed from the Hootenanny User Interface.
+
+**Q: How does the Hootenanny OSM database differ from the standard OSM database?**
+
+* Hootenanny stores a separate map (dataset) per database table to facilitate better performance when deleting maps.
+* Hootenanny stores node coordinates with a higher precision (0.01 nanodegrees vs the standard OSM database precision of 100 nanodegrees).
+* Hootenanny stores element tags in an HStore data structure which resides as a database field in each type of element table.
+
+**Q: Can Hooteannny write data to a standard OSM database?**
+
+Yes it can.  See the user documentation for details.
+
+**Q: How can I customize the Hootenanny OSM database for personal use?**
+
+Hootenanny uses [liquibase](http://www.liquibase.org/) changesets to manage its OSM database.  To customize the database, you can write your own changesets to be applied after the Hootenanny changesets are applied.
+
+**Q: What tools are available to migrate data into the hoot schema?  Can we use our own tools to insert data directly?**
+
+There are command line and web service interfaces to do this for a variety of data types.  The web services wrap the command line interface and may not be 100% in sync with what's available from the command line.  The web user interface based on iD editor uses the web services directly, so at a minimum, anything that can be done from hoot's iD instance you could do from your own tool capable of invoking the services.
+
+**Q: Does Hootenanny use database tables to perform translations?**
+
+No, Hootenanny uses JavaScript translation files internally to translate data.  The translations are stored in a "translations" folder at the root of the application.
+
+**Q: Does the Hootenanny OSM database use PostGIS?**
+
+The Hootenanny OSM database does not use PostGIS.  Both the WFS and rendering databases do use PostGIS, however.
+
+

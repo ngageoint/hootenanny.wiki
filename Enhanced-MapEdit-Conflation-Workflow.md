@@ -6,3 +6,5 @@ High level task outline:
 * Conflate that data inside of Hootenanny's iD editor
 * Write an OSM changeset that is the difference between the original MapEdit data and the conflated output back into the MapEdit database from within Hootenanny's iD editor
 * If data in the MapEdit database changes for the AOI being conflated in Hootenanny, the conflated changeset diff data will not be allowed to be written back to MapEdit due to the complexity of such a conflict resolution.
+
+View the related epic [here.](ngageoint/hootenanny#554) You must have [ZenHub](http://www.zenhub.io/) installed  in your browser in order to view the issue as an epic and see the subtasks underneath the epic.  If you do not have it installed, you can see a list of the related tasks by searching for the term "(holy grail)" in both the hootenanny and hootenanny-ui repositories.

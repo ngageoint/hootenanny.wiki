@@ -1,4 +1,4 @@
-While Hootenanny and MapEdit both store OSM data, they use different OSM schemas to accomplish this.  Therefore no conflation workflow currently exists which allows for data to flow directly between the two systems without involving many extra offline manual steps.  This task focuses on allowing for data sourced from MapEdit to be conflated within Hootenanny and then sent directly back into MapEdit.
+While Hootenanny and MapEdit both store OSM data, they use different OSM schemas to accomplish this.  Therefore, no conflation workflow currently exists which allows for data to flow directly between the two systems without involving many extra offline manual steps.  This task focuses on allowing for data sourced from MapEdit to be conflated within Hootenanny and then sent directly back into MapEdit.
 
 High level task outline:
 

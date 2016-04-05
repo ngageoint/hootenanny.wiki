@@ -7,6 +7,6 @@ Workflow:
 * After conflation, Hootenanny will store the conflated data within the Hootenanny OSM database (as it does for all conflated output currently)
 * In addition, Hootenanny will also automatically derive an OSM changeset that is the difference between the input datasets and the conflated output data
 * Finally, after conflation the changeset diff data will be automatically written back to the MapEdit database
-* CAVEAT: If any data in the MapEdit database changes for the AOI being conflated within Hootenanny, the conflated changeset diff data will not be allowed to be written back to MapEdit due to the insurmountable complexity of such a conflict resolution.
+* **CAVEAT**: If any data in the MapEdit database changes for the AOI being conflated within Hootenanny, the conflated changeset diff data will not be allowed to be written back to MapEdit due to the insurmountable complexity of such a conflict resolution.
 
 View the related epic [here.](https://github.com/ngageoint/hootenanny/issues/554) You must have [ZenHub](http://www.zenhub.io/) installed  in your browser in order to view the issue as an epic and see the subtasks underneath the epic.  If you do not have it installed, you can see a list of the related tasks by searching for the term "(holy grail)" in both the hootenanny and hootenanny-ui repositories.

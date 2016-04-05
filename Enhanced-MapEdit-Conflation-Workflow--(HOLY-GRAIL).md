@@ -14,6 +14,6 @@ While Hootenanny and MapEdit both store OSM data, they use different OSM schemas
 
 **Tasking**
 
-View the related epic [here.](https://github.com/ngageoint/hootenanny/issues/554) 
+View the related github epic [here.](https://github.com/ngageoint/hootenanny/issues/554) 
 
-You must have [ZenHub](http://www.zenhub.io/) installed in your browser in order to view the issue as an epic and see the subtasks underneath the epic.  If you do not have it installed, you can see a list of the related tasks by searching for the term "(holy grail)" in both the hootenanny and hootenanny-ui repositories.  If you have ZenHub, it is easiest to view the subtasks by clicking the "Boards" tab within ZenHub, ensuring both the hootenanny and hootenanny-ui repositories are activated, finding the #554 issue, and then clicking the "Filter by epic" button.
+You must have [ZenHub](http://www.zenhub.io/) installed in your browser in order to view the issue as an epic in github and see the subtasks underneath the epic.  If you do not have it installed, you can see a list of the related tasks by searching for the term "(holy grail)" in both the hootenanny and hootenanny-ui repositories.  If you have ZenHub, it is easiest to view the subtasks by clicking the "Boards" tab within ZenHub, ensuring both the hootenanny and hootenanny-ui repositories are activated, finding the #554 issue, and then clicking the "Filter by epic" button.

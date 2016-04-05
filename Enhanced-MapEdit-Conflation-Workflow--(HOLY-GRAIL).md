@@ -1,6 +1,6 @@
 While Hootenanny and MapEdit both store OSM data, they use different OSM schemas to accomplish this.  Therefore, no conflation workflow currently exists within iD Editor which allows for data to flow directly between the two systems.  This task focuses on allowing for data sourced from MapEdit to be conflated within Hootenanny and then sent directly back into MapEdit.
 
-**Workflow:**
+**Workflow**
 
 * From the Hootenanny iD dataset view, ingest data from MapEdit by defining a MapEdit database connection and custom AOI to allow for querying data out of MapEdit by bounding box and into Hootenanny as a dataset
 * Select the ingested MapEdit dataset(s) and conflate with any other data inside of Hootenanny's iD editor

@@ -1,3 +1,5 @@
+**Summary**
+
 While Hootenanny and MapEdit both store OSM data, they use different OSM schemas to accomplish this.  Therefore, no conflation workflow currently exists within iD Editor which allows for data to flow directly between the two systems.  This task focuses on allowing for data sourced from MapEdit to be conflated within Hootenanny and then sent directly back into MapEdit.
 
 **Workflow**
@@ -8,5 +10,7 @@ While Hootenanny and MapEdit both store OSM data, they use different OSM schemas
 * In addition, Hootenanny will also automatically derive an OSM changeset that is the difference between the input datasets and the conflated output data
 * Finally, after conflation the changeset diff data will be automatically written back to the MapEdit database
 * **CAVEAT**: If any data in the MapEdit database changes for the AOI being conflated within Hootenanny, the conflated changeset diff data will not be allowed to be written back to MapEdit due to the insurmountable complexity of such a conflict resolution.
+
+**Tasking**
 
 View the related epic [here.](https://github.com/ngageoint/hootenanny/issues/554) You must have [ZenHub](http://www.zenhub.io/) installed in your browser in order to view the issue as an epic and see the subtasks underneath the epic.  If you do not have it installed, you can see a list of the related tasks by searching for the term "(holy grail)" in both the hootenanny and hootenanny-ui repositories.  If you have ZenHub, it is easiest to view the subtasks by clicking the "Boards" tab within ZenHub, ensuring both the hootenanny and hootenanny-ui repositories are activated, finding the #554 issue, and then clicking the "Filter by epic" button.

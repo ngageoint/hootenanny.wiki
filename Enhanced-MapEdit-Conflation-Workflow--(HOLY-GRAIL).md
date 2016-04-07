@@ -1,6 +1,6 @@
 **Summary**
 
-While Hootenanny and MapEdit both store OSM data, they use different OSM schemas to accomplish this.  Therefore, no conflation workflow currently exists within iD Editor which allows for data to flow directly between the two systems.  Additionally, no mechanism currently exists to write the difference between pre-conflated input and post-conflated output back into MapEdit in order to avoid writing duplicated OSM data back into it.  This task focuses on allowing for data sourced from MapEdit to be conflated within Hootenanny and then sent directly back into MapEdit.
+While Hootenanny and MapEdit both store OSM data, they use different OSM schemas to accomplish this.  Therefore, no conflation workflow currently exists within iD Editor which allows for data to flow directly between the two systems.  Additionally, no mechanism currently exists to write the changeset difference between pre-conflated input and post-conflated output back into MapEdit in order to avoid writing duplicated OSM data back into it.  This task focuses on allowing for data sourced from MapEdit to be conflated within Hootenanny and then sent directly back into MapEdit.
 
 **Workflow**
 

@@ -5,7 +5,7 @@ While Hootenanny and MapEdit both store OSM data, they use different OSM schemas
 **Workflow**
 
 * First, from the Hootenanny iD dataset view, ingest data from MapEdit by defining a MapEdit database connection and custom AOI to allow for querying data out of MapEdit by bounding box and into Hootenanny as a dataset.
-* Next, select the ingested MapEdit dataset(s) and conflate with any other data inside of Hootenanny's iD editor.
+* Next, select the ingested MapEdit dataset and conflate with any other data inside of Hootenanny's iD editor.
 * After conflation, Hootenanny will store the conflated data output within the Hootenanny OSM database (as it does for all conflated output currently).
 * In addition, Hootenanny will also automatically derive an OSM changeset that is the difference between the input datasets and the conflated output data.
 * Finally, after conflation the OSM changeset diff data will be automatically written back to the MapEdit database by Hootenanny.

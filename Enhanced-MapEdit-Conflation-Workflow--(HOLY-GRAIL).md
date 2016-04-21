@@ -12,7 +12,7 @@ While Hootenanny and MapEdit both store OSM data, they use different OSM schemas
 
 * Finally, after conflation the derived OSM changeset will be automatically written back to the MapEdit database by Hootenanny if no data in the same AOI within the MapEdit database has changed since the conflation job was run (see caveat below).
 
-**CAVEAT**: If any data in the MapEdit database changes within the same AOI for the data being conflated by Hootenanny, the conflated changeset will not be allowed to be written back to MapEdit due to the insurmountable complexity of such a conflict resolution.  In this situation, the entire conflation process will need to be repeated, beginning at the first step.  Obviously, a sweet spot will need to be discovered between the amount of concurrent MapEdit editing activity per AOI and conflating data from that same AOI externally in Hootenanny.
+**CAVEAT**: If any data in the MapEdit database changes within the same AOI as the changeset derived for the conflated output data created Hootenanny, that changeset will not be allowed to be written back to MapEdit.  This is due to the insurmountable complexity of such a conflict resolution.  If this situation occurs, the entire conflation process involving the MapEdit input dataset will need to be repeated.  Obviously, a sweet spot will need to be discovered between the amount of concurrent MapEdit editing activity per AOI and conflating data from that same AOI externally in Hootenanny.
 
 **Tasking**
 

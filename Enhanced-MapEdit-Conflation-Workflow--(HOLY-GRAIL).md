@@ -14,7 +14,7 @@ While Hootenanny and MapEdit both store OSM data, they use different OSM schemas
 
 **CAVEAT**: If any data in the MapEdit database changes within the same AOI as the changeset derived for the conflated output data created Hootenanny, that changeset will not be allowed to be written back to MapEdit.  This is due to the insurmountable complexity of such a conflict resolution.  If this situation occurs, the entire conflation process involving the MapEdit input dataset will need to be repeated.  Obviously, a sweet spot will need to be discovered between the amount of concurrent MapEdit editing activity per AOI and conflating data from that same AOI externally in Hootenanny.
 
-**Tasking**
+**Progress**
 
 View the related github epic [here.](https://github.com/ngageoint/hootenanny/issues/554) 
 

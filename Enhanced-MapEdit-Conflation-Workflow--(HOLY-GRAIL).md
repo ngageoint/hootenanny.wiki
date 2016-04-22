@@ -10,9 +10,13 @@ While Hootenanny and MapEdit both store OSM data, they use different OSM schemas
 
 * After conflation, Hootenanny will automatically derive an OSM changeset that is the difference between the original input MapEdit dataset and the conflated output data.
 
-* Finally, after conflation the derived OSM changeset will be automatically written back to the MapEdit database by Hootenanny if no data in the same AOI within the MapEdit database has changed since the conflation job was run (see caveat below).
+* Finally, after conflation, the derived OSM changeset will be automatically written back to the MapEdit database by Hootenanny if no data in the same AOI within the MapEdit database has changed since the MapEdit data was originally ingested out of MapEdit and into Hootenanny (see more details in caveat below).
 
 **CAVEAT**: If any data in the MapEdit database changes within the same AOI as the changeset derived for the conflated output data created Hootenanny, that changeset will not be allowed to be written back to MapEdit.  This is due to the insurmountable complexity of such a conflict resolution.  If this situation occurs, the entire conflation process involving the MapEdit input dataset will need to be repeated.  Obviously, a sweet spot will need to be discovered between the amount of concurrent MapEdit editing activity per AOI and conflating data from that same AOI externally in Hootenanny.
+
+**Design Decisions**
+
+* A SQL changeset will be generated, instead of an XML .osc file that could be written via the Rails Port web services.  Using a SQL changeset will result in much better performance when the data is written back into MapEdit.  However, since the Rails Port has various data consistency checks in place to keep the MapEdit database in a consistent state, using a SQL changeset will require additional work to keep the data consistent when written back into MapEdit.  e.g. if-unused parameter, etc.
 
 **Progress**
 

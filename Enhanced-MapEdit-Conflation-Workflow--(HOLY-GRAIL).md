@@ -16,10 +16,12 @@ While Hootenanny and MapEdit both store OSM data, they use different OSM schemas
 
 **Design Decisions**
 
-* A SQL changeset will be generated, instead of an XML .osc file that could be written via the Rails Port web services.  Using a SQL changeset will result in much better performance when the data is written back into MapEdit.  However, since the Rails Port has various data consistency checks in place to keep the MapEdit database in a consistent state, using a SQL changeset will require additional work to keep the data consistent when written back into MapEdit.  e.g. if-unused parameter, etc.
+* A SQL changeset will be generated, instead of an XML .osc file that could be written via the Rails Port web services.  Using a SQL changeset will result in much better performance when the data is written back into MapEdit.  However, since the Rails Port has various data consistency checks in place to keep the MapEdit database in a proper state, using a SQL changeset will require additional work to keep the data consistent when written back into MapEdit.  e.g. if-unused parameter, etc.
 
 **Progress**
 
-View the related github epic [here.](https://github.com/ngageoint/hootenanny/issues/554) 
+To progress on individual subtasks, view the [Holy Grail Epic.](https://github.com/ngageoint/hootenanny/issues/554) 
 
-You must have [ZenHub](http://www.zenhub.io/) installed in your browser in order to view the issue as an epic in GitHub and see the subtasks underneath the epic (in the past ZenHub was a pain to install in Firefox, so you may want to use Chrome...not sure if that is still the case).  If you do not have it installed, you can see a list of the related tasks by searching for the term "(holy grail)" in both the hootenanny and hootenanny-ui repositories in GitHub.  If you do have ZenHub, it is easiest to view the subtasks by clicking the "Boards" tab within GitHub, ensuring both the hootenanny and hootenanny-ui repositories are activated from the dropdown on the left hand side of the screen, locating the #554 issue, and then clicking the "Filter by epic" button.  This lays out all the related "holy grail" issues by progress and functional type (core/services/ui).
+You must have [ZenHub](http://www.zenhub.io/) installed in your browser in order to view the issue as an epic in GitHub and see the subtasks underneath the epic (in the past ZenHub was a pain to install in Firefox, so you may want to use Chrome...not sure if that is still the case, though).  In ZenHub, it is easiest to view the subtasks by clicking the "Boards" tab within GitHub, ensuring both the hootenanny and hootenanny-ui repositories are activated from the dropdown on the left hand side of the screen, locating the #554 issue, and then clicking the "Filter by epic" button.  This lays out all the related "holy grail" issues by progress and functional type (core/services/ui).  
+
+If you do not have ZenHub installed, you can see a list of the related tasks by searching for the term "holy grail" in both the hootenanny and hootenanny-ui repositories in GitHub.

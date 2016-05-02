@@ -10,7 +10,7 @@ While Hootenanny and MapEdit both store OSM data, they use different OSM schemas
 
 **3)** Select some other dataset that was previously imported into Hootenanny as the secondary dataset.
 
-**4)** Draw an box on the map to represent the AOI for the data you want conflated.
+**4)** Draw a box on the map to represent the AOI for the data you want conflated.
 
 **5)** Conflate the data.
 

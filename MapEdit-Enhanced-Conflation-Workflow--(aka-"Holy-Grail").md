@@ -4,13 +4,19 @@ While Hootenanny and MapEdit both store OSM data, they use different OSM schemas
 
 **Workflow**
 
-**1)** First, from the Hootenanny iD dataset view, data is identified for conflation in MapEdit by defining a MapEdit database connection and an AOI.
+**1)** From the Hootenanny iD "Dataset" view, data is identified for conflation in MapEdit by defining a MapEdit database connection URL.  Once that MapEdit data connection is added as a dataset to Hootenanny, that connection can be reused repeatedly until removed.
 
-**2)** Next, from the Hootenanny iD conflation UI, select the specified MapEdit dataset as the reference dataset and conflate with any other secondary dataset previously imported into Hootenanny from a non-MapEdit data source.  Data from the MapEdit AOI is streamed directly out of MapEdit just before conflation.
+**2)** From the Hootenanny iD conflation UI, select the specified MapEdit dataset as the reference dataset.
 
-**3)** After conflation is complete, users have a chance to resolve any features marked for review as a result of the conflation and view the final output in iD Editor.
+**3)** Select some other dataset that was previously imported into Hootenanny as the secondary dataset.
 
-**4)** After all conflation reviews are resolved, users can click the "Save" button to have Hootenanny derive an OSM changeset that is the difference between the original input MapEdit reference dataset and the conflated output data and write that changeset to MapEdit (see caveat below).
+**4)** Draw an box on the map to represent the AOI for the data you want conflated.
+
+**5)** Conflate the data.
+
+**6)** After conflation is complete, users have a chance to resolve any features marked for review as a result of the conflation and view the final output in iD Editor.
+
+**7)** After all conflation reviews are resolved, users can click the "Save" button to have Hootenanny derive an OSM changeset that is the difference between the original input MapEdit reference dataset and the conflated output data and write that changeset to MapEdit (see caveat below).
 
 **CAVEAT**: If any data within the MapEdit database changes within the same AOI being conflated in Hootenanny, the derived changeset will not be allowed to be written back to MapEdit.  This is due to the insurmountable complexity of such a conflict resolution.  If this situation occurs, Hootenanny will display an error message with an explanation, and the entire conflation process involving the MapEdit input dataset will need to be repeated.  Obviously, a sweet spot will need to be discovered between the amount of concurrent MapEdit editing activity per AOI and conflating data from that same AOI externally in Hootenanny.
 

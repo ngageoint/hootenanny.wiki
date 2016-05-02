@@ -4,17 +4,17 @@ While Hootenanny and MapEdit both store OSM data, they use different OSM schemas
 
 **Workflow**
 
-**1)** From the Hootenanny iD "Dataset" view, data is identified for conflation in MapEdit by defining a MapEdit database connection URL.  Once that MapEdit data connection is added as a dataset to Hootenanny, that connection can be reused repeatedly until removed.
+**1)** From the Hootenanny iD "Dataset" view, data is identified for conflation in MapEdit by defining a MapEdit database connection URL.  Once that MapEdit data connection is added as a dataset to Hootenanny, that connection can be reused repeatedly until removed.  This operation doesn't actually ingest any data.
 
 **2)** From the Hootenanny iD conflation UI, select the specified MapEdit dataset as the reference dataset.
 
 **3)** Select some other dataset that was previously imported into Hootenanny as the secondary dataset.
 
-**4)** Draw a box on the map to represent the AOI for the data you want conflated.
+**4)** Draw a box on the map to represent the AOI you want to conflate within.
 
 **5)** Conflate the data.
 
-**6)** After conflation is complete, users have a chance to resolve any features marked for review as a result of the conflation and view the final output in iD Editor.
+**6)** After conflation is complete, users have a chance to resolve any features marked for review as a result of the conflation (if there were any marked) and view the final output in iD Editor.
 
 **7)** After all conflation reviews are resolved, users can click the "Export Data" button to have Hootenanny derive an OSM changeset that is the difference between the original input MapEdit reference dataset and the conflated output data and then write that changeset to MapEdit (see caveat below).
 

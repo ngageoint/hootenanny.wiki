@@ -20,7 +20,7 @@ While Hootenanny and MapEdit both store OSM data, they use different OSM schemas
 
 **5)** Conflate the data.
 
-**6)** After conflation is complete, users have a chance to resolve any features marked for review as a result of the conflation (if there were any marked) and view the final output in iD Editor.
+**6)** After conflation is complete, users have a chance to resolve any features marked for review as a result of the conflation (if there were any marked) and view the final output in iD Editor (normal hoot operation).
 
 ![review-1b](https://cloud.githubusercontent.com/assets/303724/14965019/f8704d60-1078-11e6-95f9-caa036db4f83.png)
 

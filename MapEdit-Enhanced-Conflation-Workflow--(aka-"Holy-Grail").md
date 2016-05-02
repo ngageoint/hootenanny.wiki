@@ -6,17 +6,27 @@ While Hootenanny and MapEdit both store OSM data, they use different OSM schemas
 
 **1)** From the Hootenanny iD "Dataset" view, data is identified for conflation in MapEdit by defining a MapEdit database connection URL.  Once that MapEdit data connection is added as a dataset to Hootenanny, that connection can be reused repeatedly until removed.  This operation doesn't actually ingest any data.
 
+![add-dataset-1b](https://cloud.githubusercontent.com/assets/303724/14965021/f87524a2-1078-11e6-8167-a1d24e4f21de.png)
+
 **2)** From the Hootenanny iD conflation UI, select the specified MapEdit dataset as the reference dataset.
 
 **3)** Select some other dataset that was previously imported into Hootenanny as the secondary dataset.
 
+![conflate-1b](https://cloud.githubusercontent.com/assets/303724/14965018/f86fc8e0-1078-11e6-9284-88c604850145.png)
+
 **4)** Draw a box on the map to represent the AOI you want to conflate within.
+
+![draw-bounds-1b](https://cloud.githubusercontent.com/assets/303724/14965020/f871dc7a-1078-11e6-8ad4-e2d373f52d00.png)
 
 **5)** Conflate the data.
 
 **6)** After conflation is complete, users have a chance to resolve any features marked for review as a result of the conflation (if there were any marked) and view the final output in iD Editor.
 
+![review-1b](https://cloud.githubusercontent.com/assets/303724/14965019/f8704d60-1078-11e6-95f9-caa036db4f83.png)
+
 **7)** After all conflation reviews are resolved, users can click the "Export Data" button to have Hootenanny derive an OSM changeset that is the difference between the original input MapEdit reference dataset and the conflated output data and then write that changeset to MapEdit (see caveat below).
+
+![export-1b](https://cloud.githubusercontent.com/assets/303724/14965017/f86c7ac8-1078-11e6-9dd3-ae4f4c2f195c.png)
 
 **CAVEAT**: If any data within the MapEdit database changes within the same AOI being conflated in Hootenanny, the derived changeset will not be allowed to be written back to MapEdit.  This is due to the insurmountable complexity of such a conflict resolution.  If this situation occurs, Hootenanny will display an error message with an explanation, and the entire conflation process involving the MapEdit input dataset will need to be repeated.  Obviously, a sweet spot will need to be discovered between the amount of concurrent MapEdit editing activity per AOI and conflating data from that same AOI externally in Hootenanny.
 

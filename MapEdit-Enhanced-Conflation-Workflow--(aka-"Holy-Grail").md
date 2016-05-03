@@ -2,7 +2,13 @@
 
 While Hootenanny and MapEdit both store OSM data, they use different OSM schemas to accomplish this.  Therefore, no conflation workflow currently exists within iD Editor which allows for data to flow directly between the two systems.  What is needed is a mechanism to read data from MapEdit, conflate it with other data in Hootenanny, and then write the changeset difference between original MapEdit input and the conflated output back into MapEdit.  This needs to be done without creating any duplicated data or having element ID conflicts during the process.
 
-**Workflow**
+**Challenges**
+
+* differing OSM schemas used by the two databases
+* potential element ID conflicts between the two databases
+* write performance for large changesets back into the MapEdit database
+
+**High Level Workflow**
 
 **1)** From the Hootenanny iD "Dataset" view, data is identified for conflation in MapEdit by defining a MapEdit database connection URL.  Once that MapEdit data connection is added as a dataset to Hootenanny, that connection can be reused repeatedly until removed.  This operation doesn't actually ingest any data.
 
@@ -41,3 +47,19 @@ To view progress on individual subtasks, view the [Holy Grail Epic.](https://git
 You must have [ZenHub](http://www.zenhub.io/) installed in your browser in order to view the issue as an epic in GitHub and see the subtasks underneath the epic (in the past ZenHub was a pain to install in Firefox, so you may want to use Chrome...not sure if that is still the case, though).  In ZenHub, it is easiest to view the subtasks by clicking the "Boards" tab within GitHub, ensuring both the hootenanny and hootenanny-ui repositories are activated from the dropdown on the left hand side of the screen, locating the #554 issue, and then clicking the "Filter by epic" button.  This lays out all the related "holy grail" issues by progress and functional type (core/services/ui).  
 
 If you do not have ZenHub installed, you can see a list of the related tasks by searching for the term "holy grail" in both the hootenanny and hootenanny-ui repositories in GitHub.
+
+**Implementation Details**
+
+**Detailed Workflow**
+
+1) The user interface passes a conflate job request to the web services containing a MapEdit database reference layer, a Hoot API database secondary layer, and an MapEdit database AOI.
+
+2) The web services do some input validation and execute the conflate command.
+
+3) The command streams data from the MapEdit database for the given AOI and conflates it with data from the Hoot  API database that has been cropped in a pre-op.
+
+4)  The conflated data is stored in a new Hoot API database dataset.  One additional tag is added to the output: 
+
+**osm_api_db_source_export_time** - This records the first instant the MapEdit data was queried out.
+
+5) 

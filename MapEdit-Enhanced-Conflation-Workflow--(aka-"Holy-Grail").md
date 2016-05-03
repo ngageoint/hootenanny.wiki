@@ -52,27 +52,27 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 **Detailed Workflow**
 
-1) When a user has selected a MapEdit AOI and Hoot data to be conflated, then the user interface passes a conflate job request to the web services containing the MapEdit database as reference layer, a Hoot API database as secondary layer, and the AOI.
+**1)** When a user has selected a MapEdit AOI and Hoot data to be conflated, then the user interface passes a conflate job request to the web services containing the MapEdit database as reference layer, a Hoot API database as secondary layer, and the AOI.
 
-2) The web services do some input validation and execute the core conflate command aynchronously.
+**2)** The web services do some input validation and execute the core conflate command aynchronously.
 
-3) The conflate command streams data from the MapEdit database for the given AOI and conflates it with data from the Hoot API database database that has been cropped to the specified AOI in a pre-op.
+**3)** The conflate command streams data from the MapEdit database for the given AOI and conflates it with data from the Hoot API database database that has been cropped to the specified AOI in a pre-op.
 
-4)  The conflated data is stored in a new Hoot API database dataset.  One additional tag is added to the output: 
+**4)**  The conflated data is stored in a new Hoot API database dataset.  One additional tag is added to the output: 
 
 **osm_api_db_source_export_time** - This records the first instant the MapEdit data was queried out.
 
-5) The user interface continually polls for the web services for the results of the conflation job results, and when that job completes, the user is then able to view the conflated data.  The user interface uses the review based web services to interactively show reviews to the user (normal hoot operation).
+**5)** The user interface continually polls for the web services for the results of the conflation job results, and when that job completes, the user is then able to view the conflated data.  The user interface uses the review based web services to interactively show reviews to the user (normal hoot operation).
 
-6) At which time the user has finished making reviews and is ready to export the results back into the same MapEdit database that the referenced data was sourced from, they can initiate this with the export operation in the user interface.  Upon export, the user interface sends to the web services the requested layer to be exported (the conflated data in the Hoot API database) and a target location to write the data to (the MapEdit database).
+**6)** At which time the user has finished making reviews and is ready to export the results back into the same MapEdit database that the referenced data was sourced from, they can initiate this with the export operation in the user interface.  Upon export, the user interface sends to the web services the requested layer to be exported (the conflated data in the Hoot API database) and a target location to write the data to (the MapEdit database).
 
-7) The web services do some input validation and execute a series of changeset commands asynchronously that have been added to a new script.
+**7)** The web services do some input validation and execute a series of changeset commands asynchronously that have been added to a new script.
 
-8) The first command executed is the derive-changeset command.  The command gets the target AOI by looking at the AOI of the referenced Hoot API database source dataset.  It then streams data from both the MapEdit database and the conflated Hoot API database for the given AOI and writes a temporary SQL changeset file that is the difference between the two.
+**8)** The first command executed is the derive-changeset command.  The command gets the target AOI by looking at the AOI of the referenced Hoot API database source dataset.  It then streams data from both the MapEdit database and the conflated Hoot API database for the given AOI and writes a temporary SQL changeset file that is the difference between the two.
 
-9) Next, the apply-changeset command is executed.  It is passed the path of the temporary SQL changeset file and the target MapEdit database.  It will first execute a query that checks to see if any changesets exist in the MapEdit database covering the given AOI and having a created time after the time recorded in the osm_api_db_source_export_time tag in the conflated data.  If so, conflicts exist, and an error is immediately thrown to be propagated back to the user.  If not, the command will write the changeset back to the MapEdit database within a database transaction.
+**9)** Next, the apply-changeset command is executed.  It is passed the path of the temporary SQL changeset file and the target MapEdit database.  It will first execute a query that checks to see if any changesets exist in the MapEdit database covering the given AOI and having a created time after the time recorded in the osm_api_db_source_export_time tag in the conflated data.  If so, conflicts exist, and an error is immediately thrown to be propagated back to the user.  If not, the command will write the changeset back to the MapEdit database within a database transaction.
 
-10) The user interface continually polls the web services for the status of the export job.  If the job fails, an error message is prominently shown to the user.  If not, a successful export message is shown. 
+**10)** The user interface continually polls the web services for the status of the export job.  If the job fails, an error message is prominently shown to the user.  If not, a successful export message is shown. 
 
 **Concerns**
 

@@ -62,7 +62,7 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 **osm_api_db_source_export_time** - This records the instant the MapEdit data was queried out.
 
-**5)** The user interface continually polls for the web services for the results of the conflation job results, and when that job completes, the user is then able to view the conflated data.  The user interface uses the review based web services to interactively show reviews to the user (normal hoot operation).
+**5)** The user interface continually polls the web services for the results of the conflation job, and when that job completes, the user is then able to view the conflated data.  The user interface uses the review based web services to interactively show reviews to the user (normal hoot operation).
 
 **6)** At which time the user has finished making reviews and is ready to export the results back into the same MapEdit database that the referenced data was sourced from, they can initiate this with the export operation in the user interface.  Upon export, the user interface sends to the web services the requested layer to be exported (the conflated data in the Hoot API database) and a target location to write the data to (the MapEdit database).
 

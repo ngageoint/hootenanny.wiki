@@ -68,7 +68,7 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 **7)** The web services do some input validation and execute a series of changeset commands asynchronously that have been added to a new script.
 
-**8)** The first command executed is the derive-changeset command.  The command gets the target AOI by looking at the AOI of the referenced Hoot API database source dataset.  It then streams data from both the MapEdit database and the conflated Hoot API database for the given AOI and writes a temporary SQL changeset file that is the difference between the two.
+**8)** The first command executed is the derive-changeset command.  The command gets the target AOI by looking at the bounds of the referenced Hoot API database's changeset(s).  It then streams data from both the MapEdit database and the conflated Hoot API database for the given AOI and writes a temporary SQL changeset file that is the difference between the two.
 
 **9)** Next, the apply-changeset command is executed.  It is passed the path of the temporary SQL changeset file and the target MapEdit database.  It will first execute a query that checks to see if any changesets exist in the MapEdit database covering the given AOI and having a created time after the time recorded in the osm_api_db_source_export_time tag in the conflated data.  If so, conflicts exist, and an error is immediately thrown to be propagated back to the user.  If not, the command will write the changeset back to the MapEdit database within a database transaction.
 

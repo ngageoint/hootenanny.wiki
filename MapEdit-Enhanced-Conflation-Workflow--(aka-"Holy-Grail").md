@@ -36,10 +36,6 @@ While Hootenanny and MapEdit both store OSM data, they use different OSM schemas
 
 **CAVEAT**: If any data within the MapEdit database changes within the same AOI being conflated in Hootenanny, the derived changeset will not be allowed to be written back to MapEdit.  This is due to the insurmountable complexity of such a conflict resolution.  If this situation occurs, Hootenanny will display an error message with an explanation, and the entire conflation process involving the MapEdit input dataset will need to be repeated.  Obviously, a sweet spot will need to be discovered between the amount of concurrent MapEdit editing activity per AOI and conflating data from that same AOI externally in Hootenanny.
 
-**Design Decisions**
-
-* A SQL changeset will be generated, instead of an XML .osc file that could be written via the Rails Port web services.  Using a SQL changeset will result in much better performance when the data is written back into MapEdit in larger changesets.  Since the Rails Port has various data consistency checks in place to keep the MapEdit database in a proper state, using a SQL changeset will require additional work by the Hootenanny SQL changeset writer in order to keep the data consistent when written back into MapEdit.  e.g. support if-unused parameter, etc.
-
 **Progress**
 
 To view progress on individual subtasks, view the [Holy Grail Epic.](https://github.com/ngageoint/hootenanny/issues/554) 
@@ -49,6 +45,10 @@ You must have [ZenHub](http://www.zenhub.io/) installed in your browser in order
 If you do not have ZenHub installed, you can see a list of the related tasks by searching for the term "holy grail" in both the hootenanny and hootenanny-ui repositories in GitHub.
 
 **Implementation Details**
+
+**Design Decisions**
+
+* A SQL changeset will be generated, instead of an XML .osc file that could be written via the Rails Port web services.  Using a SQL changeset will result in much better performance when the data is written back into MapEdit in larger changesets.  Since the Rails Port has various data consistency checks in place to keep the MapEdit database in a proper state, using a SQL changeset will require additional work by the Hootenanny SQL changeset writer in order to keep the data consistent when written back into MapEdit.  e.g. support if-unused parameter, etc.
 
 **Detailed Workflow**
 

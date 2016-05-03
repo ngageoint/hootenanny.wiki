@@ -56,7 +56,7 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 **2)** The web services do some input validation and execute the core conflate command aynchronously.
 
-**3)** The conflate command streams data from the MapEdit database for the given AOI and conflates it with data from the Hoot API database database that has been cropped to the specified AOI in a pre-op.
+**3)** The conflate command streams data from the MapEdit database for the given AOI and conflates it with data from the Hoot API database data that has been cropped to the specified AOI in a pre-op.
 
 **4)**  The conflated data is stored in a new Hoot API database dataset.  One additional tag is added to the output: 
 

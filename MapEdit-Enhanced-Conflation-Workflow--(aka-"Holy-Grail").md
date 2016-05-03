@@ -60,7 +60,7 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 **4)**  The conflated data is stored in a new Hoot API database dataset.  One additional tag is added to the output: 
 
-**osm_api_db_source_export_time** - This records the instant the MapEdit data was queried out.
+**osm_api_db_source_export_time** - This records the instant the MapEdit data was queried out of the source system.
 
 **5)** The user interface continually polls the web services for the results of the conflation job, and when that job completes, the user is then able to view the conflated data.  The user interface uses the review based web services to interactively show reviews to the user (normal hoot operation).
 

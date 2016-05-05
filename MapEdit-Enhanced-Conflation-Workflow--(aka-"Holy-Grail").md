@@ -2,6 +2,8 @@
 
 While Hootenanny and MapEdit both store OSM data, they use different OSM schemas to accomplish this.  Therefore, no conflation workflow currently exists within iD Editor which allows for data to flow directly between the two systems.  What is needed is a mechanism to read data from MapEdit, conflate it with other data in Hootenanny, and then write the changeset difference between original MapEdit input and the conflated output back into MapEdit.  This needs to be done without creating any duplicated data or having element ID conflicts during the process.
 
+slides: https://github.com/ngageoint/hootenanny/files/250698/MapEdit-Enhanced-Conflation-Workflow-5-12-16-v2.pptx
+
 **Challenges**
 
 * differing OSM schemas used by the two databases

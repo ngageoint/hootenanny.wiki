@@ -78,4 +78,4 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 **Concerns**
 
-Even with the changeset bounds check in step 9, I believe there is a potential race condition in that data within the AOI can be modified in MapEdit just before the changeset write begins.  This should be a pretty rare occurrence, unless there is very high activity in the MapEdit database.  I don't currently know of any way to prevent this from happening.
+Even with the changeset bounds check in step 9, I believe there is a potential race condition in that data within the AOI can be modified in MapEdit just before the changeset write begins.  This would cause the conflated data changeset write to overwrite those later MapEdit changes, since changesets are written as direct SQL statements and don't have the benefit of the Rails Port database transaction that occurs with an XML changeset write via the OSM web service.  This should be a pretty rare occurrence, unless there is high activity in the MapEdit database for the given AOI.  I don't currently know of any way to prevent this from happening.

@@ -1,6 +1,6 @@
 **Summary**
 
-While Hootenanny and MapEdit both store OSM data, they use different OSM schemas to accomplish this.  Therefore, no conflation workflow currently exists within iD Editor which allows for data to flow directly between the two systems.  What is needed is a mechanism to read data from MapEdit, conflate it with other data in Hootenanny, and then write the changeset difference between original MapEdit input and the conflated output back into MapEdit.  This needs to be done without creating any duplicated data or having element ID conflicts during the process.
+While Hootenanny and MapEdit both store OSM data, they use different OSM schemas to accomplish this.  Therefore, no conflation workflow currently exists within iD Editor which allows for data to flow directly between the two systems.  What is needed is a mechanism to read data from MapEdit, conflate it with other data in Hootenanny, and then write the changeset difference between original MapEdit input and the conflated output back into MapEdit. This needs to be done without creating any duplicated data or having element ID conflicts during the process.  This effort focuses on achieving these goals.  It strives to keep the implementation as simple as possible for the initial prototype to elicit feedback and prevent length development time.  After the initial prototype is accepted, then the application can be further refined as needed. 
 
 slides: https://github.com/ngageoint/hootenanny/files/250698/MapEdit-Enhanced-Conflation-Workflow-5-12-16-v2.pptx
 
@@ -37,6 +37,10 @@ slides: https://github.com/ngageoint/hootenanny/files/250698/MapEdit-Enhanced-Co
 ![export-1b](https://cloud.githubusercontent.com/assets/303724/14965017/f86c7ac8-1078-11e6-9dd3-ae4f4c2f195c.png)
 
 **CAVEAT**: If any data within the MapEdit database changes within the same AOI being conflated in Hootenanny, the derived changeset will not be allowed to be written back to MapEdit.  This is due to the insurmountable complexity of such a conflict resolution.  If this situation occurs, Hootenanny will display an error message with an explanation, and the entire conflation process involving the MapEdit input dataset will need to be repeated.  Obviously, a sweet spot will need to be discovered between the amount of concurrent MapEdit editing activity per AOI and conflating data from that same AOI externally in Hootenanny.
+
+**User Authentication**
+
+For the initial prototype, Hootenanny will simply contain a single, hardcoded set of MapEdit credentials in its configuration file.  The disadvantage to storing a single set of credentials is that all MapEdit changesets made from within Hootenanny will be tied to a single user account.  A future workflow could involve using MapEdit's OAuth to authenticate a MapEdit user inside Hootenanny.  Only after authentication into MapEdit would a Hootenanny user be allowed to read or write MapEdit data.
 
 **Progress**
 

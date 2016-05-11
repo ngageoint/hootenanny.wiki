@@ -13,7 +13,9 @@ slides: https://github.com/ngageoint/hootenanny/files/250698/MapEdit-Enhanced-Co
 
 **User Authentication**
 
-For the initial prototype, Hootenanny will simply contain a single, configurable set of MapEdit credentials in its configuration file.  The disadvantage to storing a single set of credentials is that all MapEdit changesets made from within Hootenanny will be tied to a single user account.  A future workflow could involve using MapEdit's OAuth to authenticate a MapEdit user inside Hootenanny.  Only after authentication into MapEdit would a Hootenanny user be allowed to read or write MapEdit data.
+For the initial prototype, Hootenanny will simply contain a single, configurable set of MapEdit credentials in its configuration file.  The disadvantage to storing a single set of credentials is that all MapEdit changesets made from within Hootenanny will be tied to a single user account.  
+
+A future workflow could involve using MapEdit's OAuth to authenticate a MapEdit user inside Hootenanny.  Only after authentication into MapEdit, then, would a Hootenanny user be allowed to read or write MapEdit data.  This workflow could take significant time to implement, so is not being used for the initial prototype.
 
 **High Level Workflow**
 

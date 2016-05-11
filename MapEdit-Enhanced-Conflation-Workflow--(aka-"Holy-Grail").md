@@ -53,7 +53,7 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 **Design Decisions**
 
-* A SQL changeset will be generated, instead of an XML .osc file that could be written via the Rails Port web services back into MapEdit.  Using a SQL changeset will result in much better performance when the data is written back into MapEdit in larger changesets.  Since the Rails Port has various data consistency checks in place to keep the MapEdit database in a proper state, using a SQL changeset will require additional work by the Hootenanny SQL changeset writer in order to keep the data consistent when written back into MapEdit.  e.g. support if-unused parameter, etc.
+* A SQL changeset will be generated, instead of an XML .osc file that could be written via the Rails Port web services back into MapEdit.  Using a SQL changeset will result in much better performance when the data is written back into MapEdit in larger changesets.
 
 **Detailed Workflow**
 

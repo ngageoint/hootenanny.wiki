@@ -55,7 +55,7 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 * A SQL changeset will be generated, instead of an XML .osc file that could be written via the Rails Port web services back into MapEdit.  Using a SQL changeset will result in much better performance when the data is written back into MapEdit in larger changesets.
 
-* In the initial design, element versions are being incremented during the changeset sql generation.  However, consider not them during this operation.  Doing it that way presents challenges, but may be a better way to update the MapEdit database.
+* In the initial design, element versions are being incremented during the changeset sql generation.  However, consider not them during this operation.  Doing it that way presents challenges, but may be a better way to update the MapEdit database.  Also, not incrementing the versions should get rid of the race condition described in the "Concerns" section below.
 
 * Currently, an AOI is being selected before conflation, but does it even need to be?  We could just always assume the MapEdit source data was being conflated against the entire secondary dataset in Hootenanny.
 

@@ -9,6 +9,7 @@ slides: https://github.com/ngageoint/hootenanny/files/250698/MapEdit-Enhanced-Co
 * differing OSM schemas used by the two databases
 * potential element ID conflicts between the two databases
 * write performance for large changesets back into the MapEdit database
+* authentication
 
 **High Level Workflow**
 

@@ -57,7 +57,7 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 **Detailed Workflow**
 
-**1)** When a user has selected a MapEdit AOI and Hoot data to be conflated, then the user interface passes a conflate job request to the web services containing the MapEdit database as reference layer, a Hoot API database as secondary layer, and the AOI to conflate within.
+**1)** After a user has selected a MapEdit reference layer, a hoot secondary layer, and an AOI, then the user interface passes a conflate job request to the web services containing the MapEdit database as reference layer, a Hoot API database as secondary layer, and the AOI to conflate within.
 
 **2)** The web services do some input validation and execute the core conflate command aynchronously.
 

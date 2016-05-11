@@ -55,6 +55,10 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 * A SQL changeset will be generated, instead of an XML .osc file that could be written via the Rails Port web services back into MapEdit.  Using a SQL changeset will result in much better performance when the data is written back into MapEdit in larger changesets.
 
+* In the initial design, element versions are being incremented during the changeset sql generation.  However, consider not them during this operation.  Doing it that way presents challenges, but may be a better way to update the MapEdit database.
+
+* Currently, an AOI is being selected before conflation, but does it even need to be?  We could just always assume the MapEdit source data was being conflated against the entire secondary dataset in Hootenanny.
+
 **Detailed Workflow**
 
 **1)** After a user has selected a MapEdit layer, a hoot layer, and an AOI, then the user interface passes a conflate job request to the web services containing the MapEdit database as reference layer, a Hoot API database as secondary layer, and the AOI to conflate within.
@@ -82,11 +86,3 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 Even with the changeset bounds check in step 9, I believe there is a potential race condition in that data within the AOI can be modified in MapEdit just before the changeset write begins.  This would cause the conflated data changeset write to overwrite those later MapEdit changes, since changesets are written as direct SQL statements and don't have the benefit of the Rails Port database transaction that occurs with an XML changeset write via the OSM web service.  This should be a pretty rare occurrence, unless there is high activity in the MapEdit database for the given AOI.  I don't currently know of any way to prevent this from happening.
 
 Additionally, obviously the conflict detection is predicated on changeset bounds being properly written for all changesets in the MapEdit database.  For any changesets written through the Rails Port this will always correctly happen.  For changesets written via SQL, this can't be guaranteed when SQL changesets are writtenoutside of Hootenanny code (if that actually ever occurs).
-
-**Possible Improvements**
-
-Based on some very recent discussions:
-
-* Consider not incrementing element versions as part of the changeset sql generation.  Doing this presents challenges, but may be a better way to do things.
-
-* Does an AOI even need to be selected before conflation?  We could just always assume the MapEdit source data was being conflated against the entire secondary dataset in Hootenanny.

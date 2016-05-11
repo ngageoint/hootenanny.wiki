@@ -87,4 +87,6 @@ Additionally, obviously the conflict detection is predicated on changeset bounds
 
 Based on some very recent discussions:
 
-* consider not incrementing element versions as part of the changeset sql generation
+* Consider not incrementing element versions as part of the changeset sql generation.  Doing this presents challenges, but may be a better way to do things.
+
+* Does an AOI even need to be selected before conflation?  We could just always assume the MapEdit source data was being conflated against the entire secondary dataset in Hootenanny.

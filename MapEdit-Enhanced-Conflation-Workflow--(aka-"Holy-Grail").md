@@ -11,9 +11,9 @@ slides: https://github.com/ngageoint/hootenanny/files/250698/MapEdit-Enhanced-Co
 * write performance for large changesets back into the MapEdit database
 * authentication
 
-**Authentication**
+**User Authentication**
 
-For the initial prototype, we'll configure a single MapEdit connection in a Hooteannny configuration file.
+For the initial prototype, Hootenanny will simply contain a single, hardcoded set of MapEdit credentials in its configuration file.  The disadvantage to storing a single set of credentials is that all MapEdit changesets made from within Hootenanny will be tied to a single user account.  A future workflow could involve using MapEdit's OAuth to authenticate a MapEdit user inside Hootenanny.  Only after authentication into MapEdit would a Hootenanny user be allowed to read or write MapEdit data.
 
 **High Level Workflow**
 
@@ -38,10 +38,6 @@ For the initial prototype, we'll configure a single MapEdit connection in a Hoot
 ![export-1b](https://cloud.githubusercontent.com/assets/303724/14965017/f86c7ac8-1078-11e6-9dd3-ae4f4c2f195c.png)
 
 **CAVEAT**: If any data within the MapEdit database changes within the same AOI being conflated in Hootenanny, the derived changeset will not be allowed to be written back to MapEdit.  This is due to the insurmountable complexity of such a conflict resolution.  If this situation occurs, Hootenanny will display an error message with an explanation, and the entire conflation process involving the MapEdit input dataset will need to be repeated.  Obviously, a sweet spot will need to be discovered between the amount of concurrent MapEdit editing activity per AOI and conflating data from that same AOI externally in Hootenanny.
-
-**User Authentication**
-
-For the initial prototype, Hootenanny will simply contain a single, hardcoded set of MapEdit credentials in its configuration file.  The disadvantage to storing a single set of credentials is that all MapEdit changesets made from within Hootenanny will be tied to a single user account.  A future workflow could involve using MapEdit's OAuth to authenticate a MapEdit user inside Hootenanny.  Only after authentication into MapEdit would a Hootenanny user be allowed to read or write MapEdit data.
 
 **Progress**
 

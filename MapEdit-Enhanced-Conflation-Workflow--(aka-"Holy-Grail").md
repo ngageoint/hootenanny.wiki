@@ -29,7 +29,7 @@ A future workflow could involve using MapEdit's OAuth to authenticate a MapEdit 
 
 ![draw-bounds-1b](https://cloud.githubusercontent.com/assets/303724/14965020/f871dc7a-1078-11e6-8ad4-e2d373f52d00.png)
 
-**4)** Conflate the data.
+**4)** Conflate the data.  For both the MapEdit and Hootenanny sourced data, conflation only occurs within the defined AOI.
 
 **5)** After conflation is complete, users have a chance to resolve any features marked for review as a result of the conflation (if there were any marked) and view the final output in iD Editor (normal hoot operation).
 

@@ -1,8 +1,6 @@
 **Summary**
 
-While Hootenanny and MapEdit both store OSM data, they use different database schemas to accomplish this due to the fact the two systems are used for different primary purposes (editing vs conflation).  Therefore, no conflation workflow currently exists within iD Editor which allows
-***
- for data to flow directly between the two MapEdit and Hootenanny.  What is needed is a mechanism to read data from MapEdit, conflate it with other data in Hootenanny, and then write the changeset difference between the original MapEdit input and the conflated output back into MapEdit. This needs to be done without creating any duplicated data or having element ID conflicts during the process.  This effort focuses on achieving these goals.  It strives to keep the implementation as simple as possible for the initial prototype to elicit feedback and prevent a lengthy initial development time.  After the initial prototype is complete, then the application can be further refined as needed. 
+While Hootenanny and MapEdit both store OSM data, they use different database schemas to accomplish this due to the fact the two systems are used for different primary purposes (editing vs conflation).  Therefore, no conflation workflow currently exists within iD Editor which allows for data to flow directly between the two MapEdit and Hootenanny.  What is needed is a mechanism to read data from MapEdit, conflate it with other data in Hootenanny, and then write the changeset difference between the original MapEdit input and the conflated output back into MapEdit. This needs to be done without creating any duplicated data or having element ID conflicts during the process.  This effort focuses on achieving these goals.  It strives to keep the implementation as simple as possible for the initial prototype to elicit feedback and prevent a lengthy initial development time.  After the initial prototype is complete, then the application can be further refined as needed. 
 
 slides: https://github.com/ngageoint/hootenanny/files/250698/MapEdit-Enhanced-Conflation-Workflow-5-12-16-v6.pptx
 
@@ -16,9 +14,7 @@ slides: https://github.com/ngageoint/hootenanny/files/250698/MapEdit-Enhanced-Co
 
 **User Authentication**
 
-For the initial prototype, Hootenanny will simply contain a single, configurable set of MapEdit credentials in its configuration file.  The disadvantage to storing a single set of credentials is that all MapEdit changesets made from within Hootenanny will be tied to a single user account.  
-
-A future workflow could involve using MapEdit's OAuth to authenticate a MapEdit user inside Hootenanny.  Only after authentication into MapEdit, then, would a Hootenanny user be allowed to read or write MapEdit data.  This workflow could take significant time to implement, so is not being used for the initial prototype.
+For the initial prototype, Hootenanny will simply contain a single, configurable set of MapEdit credentials in its configuration file.  The disadvantage to storing a single set of credentials is that all MapEdit changesets made from within Hootenanny will be tied to a single user account (see To Be Improved Upong section).  
 
 **High Level Workflow**
 
@@ -78,10 +74,16 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 **10)** The user interface continually polls the web services for the status of the export job.  If the job fails, an error message is prominently shown to the user.  If not, a successful export message is shown. 
 
-**Concerns**
+**To Be Improved Upon**
+
+**Authentication**
+
+The disadvantage to using a single set of MapEdit credentials within Hootenanny is that there will be no way to know what user wrote the changeset for the conflated data from Hooteannny into MapEdit.
+
+A future workflow could involve using MapEdit's OAuth to authenticate a MapEdit user inside Hootenanny.  Only after authentication into MapEdit, then, would a Hootenanny user be allowed to read or write MapEdit data.  This workflow could take significant time to implement, so is not being used for the initial prototype.
+
+**Data Conflicts**
 
 Even with the changeset bounds check in step 9, I believe there is a potential race condition in that data within the AOI can be modified in MapEdit just before the changeset write begins.  This would cause the conflated data changeset write to overwrite those later MapEdit changes, since changesets are written as direct SQL statements and don't have the benefit of the Rails Port database transaction that occurs with an XML changeset write via the OSM web service.  This should be a pretty rare occurrence, unless there is high activity in the MapEdit database for the given AOI.  I don't currently know of any way to prevent this from happening.
 
-Additionally, obviously the conflict detection is predicated on changeset bounds being properly written for all changesets in the MapEdit database.  For any changesets written through the Rails Port this will always correctly happen.  For changesets written via SQL, this can't be guaranteed when SQL changesets are writtenoutside of Hootenanny code (if that actually ever occurs).
-
-
+Additionally, obviously the conflict detection is predicated on changeset bounds being properly written for all changesets in the MapEdit database.  For any changesets written through the Rails Port this will always correctly happen.  For changesets written via SQL, this can't be guaranteed when SQL changesets are written outside of Hootenanny code (if that actually ever occurs).

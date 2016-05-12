@@ -84,7 +84,7 @@ A future workflow could involve using MapEdit's OAuth to authenticate a MapEdit 
 
 **Data Conflicts**
 
-Even with the changeset bounds check in step 9, there is a potential race condition in that data within the AOI can be modified in MapEdit just before the changeset write begins.  This would cause the conflated data changeset write to overwrite those later MapEdit changes, since changesets are written as direct SQL statements and don't have the benefit of the Rails Port database transaction that occurs with an XML changeset write via the OSM web service.  There is a very small window in which this overwrite can occur, and it should be a pretty rare occurrence.  Regardless, it needs to be eliminated.
+Even with the changeset bounds check in the final workflow step, there is a potential race condition in that data within the AOI can be modified in MapEdit just before the changeset write begins.  This would cause the conflated data changeset write to overwrite those later MapEdit changes, since changesets are written as direct SQL statements and don't have the benefit of the Rails Port database transaction that occurs with an XML changeset write via the OSM web service.  There is a very small window in which this overwrite can occur, and it should be a pretty rare occurrence.  Regardless, it needs to be eliminated.
 
 Additionally, obviously the conflict detection is predicated on changeset bounds being properly written for all changesets in the MapEdit database.  For any changesets written through the Rails Port this will always correctly happen.  For changesets written via SQL, this can't be guaranteed when SQL changesets are written outside of Hootenanny code (if that actually ever occurs).
 

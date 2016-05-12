@@ -92,8 +92,8 @@ So, to eliminate the race condition and the need to query against changeset boun
 
 **Items Brought Up During 5/12/16 Discussion**
 
-* Making it clear that changesets written back into MapEdit come from Hootenanny in the prototype - will make this change by adding a changeset tag that indicates hoot wrote the changeset
+* Making it clear that changesets written back into MapEdit come from Hootenanny in the prototype - will make this change by adding a changeset tag that indicates hoot wrote the changeset - **DONE**
 
-* JOSM validation - This is done in the current MapEdit conflation workflow.  Two ideas proposed were to do it inside Hootenanny or do it manually as cleanup after a changeset is written from Hootenanny to MapEdit.  The latter is the simpler path forward and is what will be done unless there is a pressing need to do JOSM validation within Hootenanny (assuming its possible).
+* **JOSM validation** - This is done in the current MapEdit conflation workflow.  Two ideas proposed were to do it inside Hootenanny or do it manually as cleanup after a changeset is written from Hootenanny to MapEdit.  The latter is the simpler path forward and is what will be done unless there is a pressing need to do JOSM validation within Hootenanny (assuming its possible).
 
-* Data Type - Questions were raised about how to conflate only certain types of data coming from MapEdit.  This should be able to be accomplished by properly configuring the Hootenanny advanced options prior to conflation.  If the advanced options currently available don't meet the needs of MapEdit conflation for some reason, then they may have to be enhanced.
+* **data types being conflated** - Questions were raised about how to conflate only certain types of data coming from MapEdit.  This should be able to be accomplished by properly configuring the Hootenanny advanced options prior to conflation.  If the advanced options currently available don't meet the needs of MapEdit conflation for some reason, then they may have to be enhanced.

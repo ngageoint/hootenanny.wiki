@@ -89,3 +89,11 @@ Even with the changeset bounds check in the final workflow step, there is a pote
 Additionally, obviously the conflict detection is predicated on changeset bounds being properly written for all changesets in the MapEdit database.  For any changesets written through the Rails Port this will always correctly happen.  For changesets written via SQL, this can't be guaranteed when SQL changesets are written outside of Hootenanny code (if that actually ever occurs).
 
 So, to eliminate the race condition and the need to query against changeset bounds another solution is needed (also eliminates the osm_api_db_source_export_time tag).  It will likely involve not updating element version when the changeset is written back to MapEdit.  This solution will be investigated once the initial prototype is complete.
+
+**Items Brought Up During 5/12/16 Discussion**
+
+* Making it clear that changesets written back into MapEdit come from Hootenanny in the prototype - will make this change by adding a changeset tag that indicates hoot wrote the changeset
+
+* JOSM validation - This is done in the current MapEdit conflation workflow.  Two ideas proposed were to do it inside Hootenanny or do it manually as cleanup after a changeset is written from Hootenanny to MapEdit.  The latter is the simpler path forward and is what will be done unless there is a pressing need to do JOSM validation within Hootenanny (assuming its possible).
+
+* Data Type - Questions were raised about how to conflate only certain types of data coming from MapEdit.  This should be able to be accomplished by properly configuring the Hootenanny advanced options prior to conflation.  If the advanced options currently available don't meet the needs of MapEdit conflation for some reason, then they may have to be enhanced.

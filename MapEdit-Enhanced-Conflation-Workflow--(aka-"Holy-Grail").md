@@ -54,11 +54,11 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 **Detailed Workflow**
 
-**1)** After a user has selected a MapEdit layer, a hoot layer, and an AOI, then the user interface passes a conflate job request to the web services containing the MapEdit database as reference layer, a Hoot API database as secondary layer, and the AOI to conflate within.
+**1)** After a user has selected a MapEdit layer and a hoot layer, then the user interface passes a conflate job request to the web services containing the MapEdit database as reference layer, a Hoot API database as secondary layer, and the AOI to conflate within.
 
-**2)** The web services do some input validation and execute the core conflate command aynchronously.  The services can also check here to see if the AOI covers parts of both input datasets, so that an empty output is not returned.
+**2)** The web services do some input validation and execute the core conflate command aynchronously (error thrown if the MapEdit layer is not the reference layer).  The services can also check here to see if the AOI covers parts of both input datasets, so that an empty output is not returned.
 
-**3)** The conflate command streams data from the MapEdit database for the given AOI and conflates it with data from the Hoot API database data that has been cropped to the specified AOI in a conflation pre-op.
+**3)** The conflate command streams data from the MapEdit database for the AOI of the secondary dataset and conflates it with secondary Hoot API database dataset that has been previously cropped to a desired AOI.
 
 **4)**  The conflated data is stored in a new Hoot API database dataset.  One additional tag is added to the output: **osm_api_db_source_export_time**.  This records the instant the MapEdit data was queried out of the source system.
 
@@ -68,7 +68,7 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 **7)** The web services do some input validation and execute a series of hoot changeset related commands asynchronously that have been added to a new script.
 
-**8)** The first hoot command executed is the derive-changeset command.  The command gets the target AOI by looking at the bounds of the referenced conflated layer to be exported from the Hoot API database.  It then streams data from both the MapEdit database and the conflated Hoot API database for the given AOI and writes a temporary SQL changeset file that is the difference between the two sets of data.
+**8)** The first hoot command executed is the derive-changeset command.  The command gets the target AOI by looking at the bounds of the referenced conflated layer to be exported from the Hoot API database.  It then streams in data from both the MapEdit database and the conflated Hoot API database for the given AOI and writes a temporary SQL changeset file that is the difference between the two sets of data.
 
 **9)** Next, the apply-changeset command is executed.  It is passed the path of the temporary SQL changeset file and the target MapEdit database.  It will first execute a query that checks to see if any changesets exist in the MapEdit database that were created time after the time recorded in the **osm_api_db_source_export_time** tag in the conflated data and also intersect with the AOI of the conflated data.  If so, conflicts exist, and an error is immediately thrown from the command back to the web service.  If no conflicts exist, then the command will write the changeset back into the MapEdit database within a database transaction.
 

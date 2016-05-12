@@ -9,6 +9,7 @@ slides: https://github.com/ngageoint/hootenanny/files/250698/MapEdit-Enhanced-Co
 * differing database schemas used by the two databases
 * potential element ID conflicts between the two databases
 * write performance for large changesets back into the MapEdit database
+* data consistency
 * authentication
 
 **User Authentication**
@@ -25,17 +26,13 @@ A future workflow could involve using MapEdit's OAuth to authenticate a MapEdit 
 
 ![conflate-1b](https://cloud.githubusercontent.com/assets/303724/14965018/f86fc8e0-1078-11e6-9284-88c604850145.png)
 
-**3)** Draw a box on the map to represent the AOI you want to conflate within.
+**3)** Conflate the data.  For both the MapEdit and Hootenanny sourced data, conflation only occurs within the defined AOI.
 
-![draw-bounds-1b](https://cloud.githubusercontent.com/assets/303724/14965020/f871dc7a-1078-11e6-8ad4-e2d373f52d00.png)
-
-**4)** Conflate the data.  For both the MapEdit and Hootenanny sourced data, conflation only occurs within the defined AOI.
-
-**5)** After conflation is complete, users have a chance to resolve any features marked for review as a result of the conflation (if there were any marked) and view the final output in iD Editor (normal hoot operation).
+**4)** After conflation is complete, users have a chance to resolve any features marked for review as a result of the conflation (if there were any marked) and view the final output in iD Editor (normal hoot operation).
 
 ![review-1b](https://cloud.githubusercontent.com/assets/303724/14965019/f8704d60-1078-11e6-95f9-caa036db4f83.png)
 
-**6)** After all conflation reviews are resolved, users can click the "Export Data" button to have Hootenanny derive an OSM changeset that is the difference between the original input MapEdit reference dataset and the conflated output data and then write that changeset back into MapEdit (see caveat below).
+**5)** After all conflation reviews are resolved, users can click the "Export Data" button to have Hootenanny derive an OSM changeset that is the difference between the original input MapEdit reference dataset and the conflated output data and then write that changeset back into MapEdit (see caveat below).
 
 ![export-1b](https://cloud.githubusercontent.com/assets/303724/14965017/f86c7ac8-1078-11e6-9dd3-ae4f4c2f195c.png)
 

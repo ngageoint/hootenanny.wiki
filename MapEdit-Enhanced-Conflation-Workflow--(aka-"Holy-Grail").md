@@ -56,7 +56,7 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 **1)** After a user has selected a MapEdit layer and a hoot layer, then the user interface passes a conflate job request to the web services containing the MapEdit database as reference layer, a Hoot API database as secondary layer, and the AOI to conflate within.
 
-**2)** The web services do some input validation and execute the core conflate command aynchronously (error thrown if the MapEdit layer is not the reference layer).  The services can also check here to see if the AOI covers parts of both input datasets, so that an empty output is not returned.
+**2)** The web services do some input validation and execute the core conflate command aynchronously (error thrown if the MapEdit layer is not the reference layer).
 
 **3)** The conflate command streams data from the MapEdit database for the AOI of the secondary dataset and conflates it with secondary Hoot API database dataset that has been previously cropped to a desired AOI.
 

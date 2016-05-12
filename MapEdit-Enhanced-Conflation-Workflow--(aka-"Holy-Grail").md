@@ -1,6 +1,8 @@
 **Summary**
 
-While Hootenanny and MapEdit both store OSM data, they use different database schemas to accomplish this due to the fact the two systems are used for different primary purposes (editing vs conflation).  Therefore, no conflation workflow currently exists within iD Editor which allows for data to flow directly between the two MapEdit and Hootenanny.  What is needed is a mechanism to read data from MapEdit, conflate it with other data in Hootenanny, and then write the changeset difference between the original MapEdit input and the conflated output back into MapEdit. This needs to be done without creating any duplicated data or having element ID conflicts during the process.  This effort focuses on achieving these goals.  It strives to keep the implementation as simple as possible for the initial prototype to elicit feedback and prevent a lengthy initial development time.  After the initial prototype is complete, then the application can be further refined as needed. 
+While Hootenanny and MapEdit both store OSM data, they use different database schemas to accomplish this due to the fact the two systems are used for different primary purposes (editing vs conflation).  Therefore, no conflation workflow currently exists within iD Editor which allows
+***
+ for data to flow directly between the two MapEdit and Hootenanny.  What is needed is a mechanism to read data from MapEdit, conflate it with other data in Hootenanny, and then write the changeset difference between the original MapEdit input and the conflated output back into MapEdit. This needs to be done without creating any duplicated data or having element ID conflicts during the process.  This effort focuses on achieving these goals.  It strives to keep the implementation as simple as possible for the initial prototype to elicit feedback and prevent a lengthy initial development time.  After the initial prototype is complete, then the application can be further refined as needed. 
 
 slides: https://github.com/ngageoint/hootenanny/files/250698/MapEdit-Enhanced-Conflation-Workflow-5-12-16-v6.pptx
 
@@ -54,8 +56,6 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 
 * In the initial design, element versions are being incremented during the changeset sql generation.  However, consider not them during this operation.  Doing it that way presents challenges, but may be a better way to update the MapEdit database.  Also, not incrementing the versions should get rid of the race condition described in the "Concerns" section below.
 
-* Currently, an AOI is being selected before conflation, but does it even need to be?  We could just always assume the MapEdit source data was being conflated against the entire secondary dataset in Hootenanny.
-
 **Detailed Workflow**
 
 **1)** After a user has selected a MapEdit layer, a hoot layer, and an AOI, then the user interface passes a conflate job request to the web services containing the MapEdit database as reference layer, a Hoot API database as secondary layer, and the AOI to conflate within.
@@ -83,3 +83,5 @@ If you do not have ZenHub installed, you can see a list of the related tasks by 
 Even with the changeset bounds check in step 9, I believe there is a potential race condition in that data within the AOI can be modified in MapEdit just before the changeset write begins.  This would cause the conflated data changeset write to overwrite those later MapEdit changes, since changesets are written as direct SQL statements and don't have the benefit of the Rails Port database transaction that occurs with an XML changeset write via the OSM web service.  This should be a pretty rare occurrence, unless there is high activity in the MapEdit database for the given AOI.  I don't currently know of any way to prevent this from happening.
 
 Additionally, obviously the conflict detection is predicated on changeset bounds being properly written for all changesets in the MapEdit database.  For any changesets written through the Rails Port this will always correctly happen.  For changesets written via SQL, this can't be guaranteed when SQL changesets are writtenoutside of Hootenanny code (if that actually ever occurs).
+
+

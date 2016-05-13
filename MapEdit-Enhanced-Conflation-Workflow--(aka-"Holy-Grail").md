@@ -38,7 +38,9 @@ For the initial prototype, Hootenanny will simply contain a single, configurable
 
 **Progress**
 
-To view progress on individual subtasks, view the [Holy Grail Epic.](https://github.com/ngageoint/hootenanny/issues/554) 
+To view progress on individual subtasks for the prototype, view the [Holy Grail Prototype Epic.](https://github.com/ngageoint/hootenanny/issues/554) 
+
+To view progress on individual subtasks for enhancements beyond the initial prototype, view the [Holy Grail Enhancements Epic.](https://github.com/ngageoint/hootenanny/issues/721) 
 
 You must have [ZenHub](http://www.zenhub.io/) installed in your browser in order to view the issue as an epic in GitHub and see the subtasks underneath the epic (in the past ZenHub was a pain to install in Firefox, so you may want to use Chrome...not sure if that is still the case, though).  In ZenHub, it is easiest to view the subtasks by clicking the "Boards" tab within GitHub, ensuring both the hootenanny and hootenanny-ui repositories are activated from the dropdown on the left hand side of the screen, locating the #554 issue, and then clicking the "Filter by epic" button.  This lays out all the related "holy grail" issues by progress and functional type (core/services/ui).  
 

@@ -4,6 +4,10 @@ While Hootenanny and MapEdit both store OSM data, they use different database sc
 
 slides: https://github.com/ngageoint/hootenanny/files/250698/MapEdit-Enhanced-Conflation-Workflow-5-12-16-v6.pptx
 
+prototype progress: [Holy Grail Prototype Epic.](https://github.com/ngageoint/hootenanny/issues/554) 
+
+suggested future enhancements: [Holy Grail Enhancements Epic.](https://github.com/ngageoint/hootenanny/issues/721) 
+
 **Challenges**
 
 * differing database schemas used by the two databases

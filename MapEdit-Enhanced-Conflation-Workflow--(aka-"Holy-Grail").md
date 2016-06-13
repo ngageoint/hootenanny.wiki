@@ -1,4 +1,4 @@
-**As of 6/13/16, the initial prototype has been merged into the develop branch.  Therefore, certain documentation on this page has been superceded by the official documentation in the "Conflating OSM API Database Data" section of the Hootenanny User Interface Guide.**
+**As of 6/13/16, the initial prototype for the effort described on this page has been merged into the develop branch.  Therefore, certain documentation on this page has been superceded by the official documentation in the "Conflating OSM API Database Data" section of the Hootenanny User Interface Guide.**
 
 **Summary**
 

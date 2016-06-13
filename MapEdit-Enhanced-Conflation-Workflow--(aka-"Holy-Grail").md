@@ -1,4 +1,4 @@
-**As of 6/13/16, the initial prototype for the effort described on this page has been merged into the develop branch.  Therefore, certain documentation on this page has been superceded by the official documentation in the "Conflating OSM API Database Data" section of the Hootenanny User Interface Guide.  This page will remain as a location to suggest future improvements to the conflation workflow as well as share technical details of its implementation.**
+**As of 6/13/16, the initial prototype for the effort described on this page has been merged into the develop GitHub branch.  Therefore, certain documentation on this page has been superceded by the official documentation in the "Conflating OSM API Database Data" section of the Hootenanny User Interface Guide.  This page will remain as a location to suggest future improvements to the conflation workflow as well as share technical details of its implementation.**
 
 **Summary**
 

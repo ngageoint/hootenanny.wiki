@@ -3,5 +3,5 @@ A POI to building conflation prototype was initially created in 2014 but has not
 * `git clone https://github.com/ngageoint/hootenanny.git`
 * `cd hootenanny && vagrant up`
 * `make docs`
-* example command (the extra creator configuration is required b/c PLACES is still the default POI to POI algorithm, however Unifying POI to POI performs much better with POI to building conflation): 
+* example command (the extra creator configuration is required b/c PLACES is still the default POI to POI algorithm, however POI to building conflation performs much better with Unifying POI to POI): 
 `hoot conflate -D match.creators="hoot::BuildingMatchCreator;hoot::ScriptMatchCreator,PoiGeneric.js;hoot::PoiPolygonMatchCreator" -D merger.creators="hoot::BuildingMergerCreator;hoot::ScriptMergerCreator;hoot::PoiPolygonMergerCreator" input1.osm input2.osm output.osm`

@@ -38,6 +38,8 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 
 ###7) Finally, update your mapping task status in the Tasking Manager.
 
+![hot-update-task](https://cloud.githubusercontent.com/assets/303724/17823822/959d24ba-662c-11e6-8af1-cd69df8c503d.png)
+
 #Data Flow Diagrams
 
 ![step1](https://cloud.githubusercontent.com/assets/303724/17823012/6010812e-6628-11e6-9587-ff78c5d45d90.png)

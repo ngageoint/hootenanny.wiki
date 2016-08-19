@@ -1,7 +1,6 @@
 * upload custom data into hoot
 * launch tasking manager and pick a task; tasking manager shows overlay with me data
-* click edit
-* opens up hoot's id editor, showing the task area; me layer is locked as the primary layer
+* click edit; opens up hoot's id editor, showing the task area; me layer is locked as the primary conflation layer
 * select your custom data as your secondary layer
 * hoot stays fixed on the task area, so you can see what overlap your custom data has with it
 * conflate

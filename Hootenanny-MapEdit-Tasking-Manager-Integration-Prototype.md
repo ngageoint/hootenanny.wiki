@@ -4,7 +4,7 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 
 1. Upload your custom data into Hootenanny that you wish to conflate with MapEdit data.
 
-
+![hoot_add_dataset](https://cloud.githubusercontent.com/assets/303724/17823462/a3d9279c-662a-11e6-80cb-ec288c34296b.png)
 
 2. Launch the Tasking Manager and pick a task.  The Tasking Manager will show the task area with MapEdit data overlayed within.
 

@@ -24,7 +24,7 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 
 5) Review any matches Hootenanny has flagged and make manual edits to resolve the conflicts.
 
-
+![hoot-review](https://cloud.githubusercontent.com/assets/303724/17820344/5dc6d03e-661a-11e6-9ab8-661259822a0e.png)
 
 6) Save the conflated data back into MapEdit.
 ** This generates a changeset which is the difference between the conflated layer and the original MapEdit data within the task area and saves that changeset to MapEdit.  
@@ -36,7 +36,7 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 
 ------------------------------------------------------
 
-![hoot-review](https://cloud.githubusercontent.com/assets/303724/17820344/5dc6d03e-661a-11e6-9ab8-661259822a0e.png)
+
 ![hoot-save](https://cloud.githubusercontent.com/assets/303724/17820343/5dc41218-661a-11e6-9b25-75c28c945ea1.png)
 ![hoot-save-alt-2](https://cloud.githubusercontent.com/assets/303724/17820346/5dc916e6-661a-11e6-8e71-8545166e5115.png)
 ![hot-initial-2](https://cloud.githubusercontent.com/assets/303724/17820345/5dc6e59c-661a-11e6-9fc7-32941118f632.png)

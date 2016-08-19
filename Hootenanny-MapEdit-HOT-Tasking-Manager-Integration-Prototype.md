@@ -42,7 +42,7 @@ An initial idea about how the integration between the HOT Tasking Manager, MapEd
 
 ![hot-update-task](https://cloud.githubusercontent.com/assets/303724/17823822/959d24ba-662c-11e6-8af1-cd69df8c503d.png)
 
-#Data Flow Diagrams
+#(Ugly) Data Flow Diagrams
 
 ![step1](https://cloud.githubusercontent.com/assets/303724/17823012/6010812e-6628-11e6-9587-ff78c5d45d90.png)
 ![step2](https://cloud.githubusercontent.com/assets/303724/17823013/6018c1e0-6628-11e6-8341-827308ca720d.png)

@@ -6,9 +6,11 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 
 ![hoot_add_dataset](https://cloud.githubusercontent.com/assets/303724/17823462/a3d9279c-662a-11e6-80cb-ec288c34296b.png)
 
-2) Launch the Tasking Manager and pick a task.  The Tasking Manager will show the task area with MapEdit data overlayed within.
+2) Login to MapEdit, and then launch the Tasking Manager and pick a task.  The Tasking Manager will show the task area with MapEdit data overlayed within.
 
+![me-osm-login-2](https://cloud.githubusercontent.com/assets/303724/17820348/5dcfddbe-661a-11e6-9d26-fd5692e82c46.png)
 ![hot-initial-2](https://cloud.githubusercontent.com/assets/303724/17820345/5dc6e59c-661a-11e6-9fc7-32941118f632.png)
+![hot-task-selected-2](https://cloud.githubusercontent.com/assets/303724/17820349/5dd1edac-661a-11e6-92c0-aa35a2c2b893.png)
 
 3) Begin editing in the task area by launching Hootenanny's iD Editor.  
 ** Hoot will ingest the MapEdit data from the task area and show it overlayed within the task area.  
@@ -16,11 +18,10 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 ** Select your previously uploaded custom data layer as the secondary layer.
 ** Hoot's display remains fixed on the task area, regardless of the data loaded, so you can see what overlap your custom data has with the task area.
 
+![hot-start-mapping-2](https://cloud.githubusercontent.com/assets/303724/17820347/5dc96a60-661a-11e6-9513-b8b33d9459d9.png)
 ![hoot-conflate](https://cloud.githubusercontent.com/assets/303724/17820342/5dc0bf8c-661a-11e6-9fcd-f45cebc6ec37.png)
 
 4) Conflate the data layers.
-
-
 
 5) Review any matches Hootenanny has flagged and make manual edits to resolve the conflicts.  Finish the conflation job.
 
@@ -37,9 +38,6 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 
 ------------------------------------------------------
 
-![hot-start-mapping-2](https://cloud.githubusercontent.com/assets/303724/17820347/5dc96a60-661a-11e6-9513-b8b33d9459d9.png)
-![hot-task-selected-2](https://cloud.githubusercontent.com/assets/303724/17820349/5dd1edac-661a-11e6-92c0-aa35a2c2b893.png)
-![me-osm-login-2](https://cloud.githubusercontent.com/assets/303724/17820348/5dcfddbe-661a-11e6-9d26-fd5692e82c46.png)
 ![step1](https://cloud.githubusercontent.com/assets/303724/17823012/6010812e-6628-11e6-9587-ff78c5d45d90.png)
 ![step2](https://cloud.githubusercontent.com/assets/303724/17823013/6018c1e0-6628-11e6-8341-827308ca720d.png)
 ![step3](https://cloud.githubusercontent.com/assets/303724/17823015/601d5868-6628-11e6-8c40-0643435a0d5f.png)

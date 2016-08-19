@@ -33,6 +33,7 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 
 ###6) Save the conflated data back into MapEdit.
 * This generates a changeset which is the difference between the conflated layer and the original MapEdit data within the task area and saves that changeset to MapEdit.  
+* If the conflated data ends up being very large, despite picking a smaller task area, we'll have to write multiple changesets through the MapEdit web service.  If that is too slow, then it can be done directly with SQL, which is how MapEdit conflation currently works within Hoot (it might end up being an either/or type of thing).
 * If you encounter any conflicts with MapEdit when saving the data, resolve those conflicts inside Hoot's iD Editor and resubmit the conflated data changeset to MapEdit.
 
 ![hoot-save-alt-2](https://cloud.githubusercontent.com/assets/303724/17820346/5dc916e6-661a-11e6-8e71-8545166e5115.png)

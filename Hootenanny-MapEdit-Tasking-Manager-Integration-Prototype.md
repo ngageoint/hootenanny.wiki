@@ -16,7 +16,7 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 ** Select your previously uploaded custom data layer as the secondary layer.
 ** Hoot's display remains fixed on the task area, regardless of the data loaded, so you can see what overlap your custom data has with the task area.
 
-
+![hoot-conflate](https://cloud.githubusercontent.com/assets/303724/17820342/5dc0bf8c-661a-11e6-9fcd-f45cebc6ec37.png)
 
 4) Conflate the data layers.
 
@@ -36,7 +36,6 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 
 ------------------------------------------------------
 
-![hoot-conflate](https://cloud.githubusercontent.com/assets/303724/17820342/5dc0bf8c-661a-11e6-9fcd-f45cebc6ec37.png)
 ![hoot-review](https://cloud.githubusercontent.com/assets/303724/17820344/5dc6d03e-661a-11e6-9ab8-661259822a0e.png)
 ![hoot-save](https://cloud.githubusercontent.com/assets/303724/17820343/5dc41218-661a-11e6-9b25-75c28c945ea1.png)
 ![hoot-save-alt-2](https://cloud.githubusercontent.com/assets/303724/17820346/5dc916e6-661a-11e6-8e71-8545166e5115.png)

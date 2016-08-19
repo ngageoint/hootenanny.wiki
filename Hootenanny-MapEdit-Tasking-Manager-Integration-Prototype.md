@@ -6,7 +6,8 @@
 * conflate
 * review
 * save: generates a changeset between the conflated layer and the original me data in that task area
-* resolve save conflicts through id editor
+* resolve possible save conflicts through id editor
+* update task status in tasking manager
 
 ------------------------------------------------------
 

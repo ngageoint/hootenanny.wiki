@@ -1,4 +1,4 @@
-An initial idea about how the integration between the HOT Tasking Manager, MapEdit, and Hooteanny might occur.
+An initial idea about how the integration between the HOT Tasking Manager, MapEdit, and Hootenanny might occur...probably has several holes...
 
 NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some of the ideas presented here may not end up being feasible.
 

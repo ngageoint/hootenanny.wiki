@@ -3,6 +3,7 @@ A POI to building conflation prototype was initially created in 2014 but has not
 * `git clone https://github.com/ngageoint/hootenanny.git` - get the code
 * `cd hootenanny && vagrant up` - launch your hoot instance
 * `git checkout 205` - branch prototype is on
+* `make -sj4` - compile the branch code (I think vagrant is already configured with --with-rnd, right?)
 * `make docs` - build the documentation (optional)
 * example conflation command (the extra creator configuration is required b/c PLACES is still the default POI to POI algorithm, however POI to building conflation performs much better with Unifying POI to POI): 
 `hoot conflate -D match.creators="hoot::BuildingMatchCreator;hoot::ScriptMatchCreator,PoiGeneric.js;hoot::PoiPolygonMatchCreator" -D merger.creators="hoot::BuildingMergerCreator;hoot::ScriptMergerCreator;hoot::PoiPolygonMergerCreator" input1.osm input2.osm output.osm`

@@ -1,7 +1,5 @@
 * upload custom data into hoot
-* open the tasking manager
-* pick a task
-* tasking manager shows overlay with me data
+* launch tasking manager and pick a task; tasking manager shows overlay with me data
 * click edit
 * opens up hoot's id editor, showing the task area; me layer is locked as the primary layer
 * select your custom data as your secondary layer

@@ -16,10 +16,10 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 
 ###3) Begin editing in the task area by launching Hootenanny's iD Editor.  
 * We'll have a dropdown option available for "Hootenanny iD Editor".
-* Hoot will auto-ingest the MapEdit data from the task area and show it overlayed within the task area.  
+* Hoot will auto-ingest the MapEdit data from the task area and show it overlayed within the task area (use your imagination, I didn't draw the task area on the hoot iD image).  
 * The MapEdit layer will be set and locked as the primary conflation layer.  
 * Select your previously uploaded custom data layer as the secondary layer.
-* Hoot's display remains fixed on the task area, regardless of the data loaded, so you can see what overlap your custom data has with the task area.
+* Hoot's display remains fixed on the task area, regardless of the data loaded, so you can see what overlap your custom data has with the task area (use your imagination...not shown in pic).
 
 ![hot-start-mapping-2](https://cloud.githubusercontent.com/assets/303724/17820347/5dc96a60-661a-11e6-9513-b8b33d9459d9.png)
 ![hoot-conflate](https://cloud.githubusercontent.com/assets/303724/17820342/5dc0bf8c-661a-11e6-9fcd-f45cebc6ec37.png)

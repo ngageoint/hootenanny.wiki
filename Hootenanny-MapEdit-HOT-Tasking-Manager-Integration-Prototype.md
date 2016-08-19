@@ -8,13 +8,14 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 
 ![hoot_add_dataset](https://cloud.githubusercontent.com/assets/303724/17823462/a3d9279c-662a-11e6-80cb-ec288c34296b.png)
 
-###2) Log into MapEdit, launch the Tasking Manager, and pick a task.  After launching, the Tasking Manager will show the task area with MapEdit data overlayed within.  We can have special conflation tasks configured specifically for use with Hootenanny.
+###2) Log into MapEdit, launch the Tasking Manager, and pick a task.  After launching, the Tasking Manager will show the task area with MapEdit data overlayed within.
 
 ![me-osm-login-2](https://cloud.githubusercontent.com/assets/303724/17820348/5dcfddbe-661a-11e6-9d26-fd5692e82c46.png)
 ![hot-initial-2](https://cloud.githubusercontent.com/assets/303724/17820345/5dc6e59c-661a-11e6-9fc7-32941118f632.png)
 ![hot-task-selected-2](https://cloud.githubusercontent.com/assets/303724/17820349/5dd1edac-661a-11e6-92c0-aa35a2c2b893.png)
 
 ###3) Begin editing in the task area by launching Hootenanny's iD Editor.  
+** We'll have a dropdown option available for "Hootenanny iD Editor".
 ** Hoot will ingest the MapEdit data from the task area and show it overlayed within the task area.  
 ** The MapEdit layer will be set and locked as the primary conflation layer.  
 ** Select your previously uploaded custom data layer as the secondary layer.

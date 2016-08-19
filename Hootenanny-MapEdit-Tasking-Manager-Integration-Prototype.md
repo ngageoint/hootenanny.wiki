@@ -1,10 +1,10 @@
-* upload custom data into hoot
-* launch tasking manager and pick a task; tasking manager shows overlay with me data
-* click edit; opens up hoot's id editor, showing the task area; me layer is locked as the primary conflation layer; select your custom data as your secondary layer; hoot stays fixed on the task area, so you can see what overlap your custom data has with it
-* conflate
-* review
-* save: generates a changeset between the conflated layer and the original me data in that task area; resolve any save conflicts experienced inside of id editor with manual edits
-* update task status in tasking manager
+1. upload custom data into hoot
+2. launch tasking manager and pick a task; tasking manager shows overlay with me data
+3. click edit; opens up hoot's id editor, showing the task area; me layer is locked as the primary conflation layer; select your custom data as your secondary layer; hoot stays fixed on the task area, so you can see what overlap your custom data has with it
+4. conflate
+5. review
+6. save: generates a changeset between the conflated layer and the original me data in that task area; resolve any save conflicts experienced inside of id editor with manual edits
+7. update task status in tasking manager
 
 ------------------------------------------------------
 

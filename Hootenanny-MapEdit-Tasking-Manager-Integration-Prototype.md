@@ -4,17 +4,17 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 
 #Description
 
-##1) Upload your custom data into Hootenanny that you wish to conflate with MapEdit data.
+##1#) Upload your custom data into Hootenanny that you wish to conflate with MapEdit data.
 
 ![hoot_add_dataset](https://cloud.githubusercontent.com/assets/303724/17823462/a3d9279c-662a-11e6-80cb-ec288c34296b.png)
 
-##2) Login to MapEdit, and then launch the Tasking Manager and pick a task.  The Tasking Manager will show the task area with MapEdit data overlayed within.
+###2) Login to MapEdit, and then launch the Tasking Manager and pick a task.  The Tasking Manager will show the task area with MapEdit data overlayed within.
 
 ![me-osm-login-2](https://cloud.githubusercontent.com/assets/303724/17820348/5dcfddbe-661a-11e6-9d26-fd5692e82c46.png)
 ![hot-initial-2](https://cloud.githubusercontent.com/assets/303724/17820345/5dc6e59c-661a-11e6-9fc7-32941118f632.png)
 ![hot-task-selected-2](https://cloud.githubusercontent.com/assets/303724/17820349/5dd1edac-661a-11e6-92c0-aa35a2c2b893.png)
 
-##3) Begin editing in the task area by launching Hootenanny's iD Editor.  
+###3) Begin editing in the task area by launching Hootenanny's iD Editor.  
 ** Hoot will ingest the MapEdit data from the task area and show it overlayed within the task area.  
 ** The MapEdit layer will be set and locked as the primary conflation layer.  
 ** Select your previously uploaded custom data layer as the secondary layer.
@@ -23,20 +23,20 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 ![hot-start-mapping-2](https://cloud.githubusercontent.com/assets/303724/17820347/5dc96a60-661a-11e6-9513-b8b33d9459d9.png)
 ![hoot-conflate](https://cloud.githubusercontent.com/assets/303724/17820342/5dc0bf8c-661a-11e6-9fcd-f45cebc6ec37.png)
 
-##4) Conflate the data layers.
+###4) Conflate the data layers.
 
-##5) Review any matches Hootenanny has flagged and make manual edits to resolve the conflicts.  Finish the conflation job.
+###5) Review any matches Hootenanny has flagged and make manual edits to resolve the conflicts.  Finish the conflation job.
 
 ![hoot-review](https://cloud.githubusercontent.com/assets/303724/17820344/5dc6d03e-661a-11e6-9ab8-661259822a0e.png)
 ![hoot-save](https://cloud.githubusercontent.com/assets/303724/17820343/5dc41218-661a-11e6-9b25-75c28c945ea1.png)
 
-##6) Save the conflated data back into MapEdit.
+###6) Save the conflated data back into MapEdit.
 ** This generates a changeset which is the difference between the conflated layer and the original MapEdit data within the task area and saves that changeset to MapEdit.  
 ** If you encounter any conflicts with MapEdit when saving the data, resolve those conflicts inside Hoot's iD Editor and resubmit the conflated data changeset to MapEdit.
 
 ![hoot-save-alt-2](https://cloud.githubusercontent.com/assets/303724/17820346/5dc916e6-661a-11e6-8e71-8545166e5115.png)
 
-##7) Finally, update your mapping task status in the Tasking Manager.
+###7) Finally, update your mapping task status in the Tasking Manager.
 
 #Data Flow Diagrams
 

@@ -15,11 +15,11 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 ![hot-task-selected-2](https://cloud.githubusercontent.com/assets/303724/17820349/5dd1edac-661a-11e6-92c0-aa35a2c2b893.png)
 
 ###3) Begin editing in the task area by launching Hootenanny's iD Editor.  
-** We'll have a dropdown option available for "Hootenanny iD Editor".
-** Hoot will ingest the MapEdit data from the task area and show it overlayed within the task area.  
-** The MapEdit layer will be set and locked as the primary conflation layer.  
-** Select your previously uploaded custom data layer as the secondary layer.
-** Hoot's display remains fixed on the task area, regardless of the data loaded, so you can see what overlap your custom data has with the task area.
+* We'll have a dropdown option available for "Hootenanny iD Editor".
+* Hoot will auto-ingest the MapEdit data from the task area and show it overlayed within the task area.  
+* The MapEdit layer will be set and locked as the primary conflation layer.  
+* Select your previously uploaded custom data layer as the secondary layer.
+* Hoot's display remains fixed on the task area, regardless of the data loaded, so you can see what overlap your custom data has with the task area.
 
 ![hot-start-mapping-2](https://cloud.githubusercontent.com/assets/303724/17820347/5dc96a60-661a-11e6-9513-b8b33d9459d9.png)
 ![hoot-conflate](https://cloud.githubusercontent.com/assets/303724/17820342/5dc0bf8c-661a-11e6-9fcd-f45cebc6ec37.png)
@@ -32,8 +32,8 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 ![hoot-save](https://cloud.githubusercontent.com/assets/303724/17820343/5dc41218-661a-11e6-9b25-75c28c945ea1.png)
 
 ###6) Save the conflated data back into MapEdit.
-** This generates a changeset which is the difference between the conflated layer and the original MapEdit data within the task area and saves that changeset to MapEdit.  
-** If you encounter any conflicts with MapEdit when saving the data, resolve those conflicts inside Hoot's iD Editor and resubmit the conflated data changeset to MapEdit.
+* This generates a changeset which is the difference between the conflated layer and the original MapEdit data within the task area and saves that changeset to MapEdit.  
+* If you encounter any conflicts with MapEdit when saving the data, resolve those conflicts inside Hoot's iD Editor and resubmit the conflated data changeset to MapEdit.
 
 ![hoot-save-alt-2](https://cloud.githubusercontent.com/assets/303724/17820346/5dc916e6-661a-11e6-8e71-8545166e5115.png)
 

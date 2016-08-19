@@ -1,4 +1,4 @@
-*  upload custom data into hoot
+* upload custom data into hoot
 * open the tasking manager
 * pick a task
 * tasking manager shows overlay with me data

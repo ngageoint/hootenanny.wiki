@@ -8,7 +8,7 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 
 ![hoot_add_dataset](https://cloud.githubusercontent.com/assets/303724/17823462/a3d9279c-662a-11e6-80cb-ec288c34296b.png)
 
-###2) Login to MapEdit, and then launch the Tasking Manager and pick a task.  The Tasking Manager will show the task area with MapEdit data overlayed within.
+###2) Log into MapEdit, launch the Tasking Manager, and pick a task.  After launching, the Tasking Manager will show the task area with MapEdit data overlayed within.  We can have special conflation tasks configured specifically for use with Hootenanny.
 
 ![me-osm-login-2](https://cloud.githubusercontent.com/assets/303724/17820348/5dcfddbe-661a-11e6-9d26-fd5692e82c46.png)
 ![hot-initial-2](https://cloud.githubusercontent.com/assets/303724/17820345/5dc6e59c-661a-11e6-9fc7-32941118f632.png)

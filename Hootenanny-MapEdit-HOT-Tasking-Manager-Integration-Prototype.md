@@ -26,7 +26,7 @@ NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some
 
 ###4) Conflate the data layers.
 
-###5) Review any matches Hootenanny has flagged and make manual edits to resolve the conflicts.  Finish the conflation job.
+###5) Review any matches Hootenanny has flagged, make manual edits to resolve the conflicts, and finish the conflation job.
 
 ![hoot-review](https://cloud.githubusercontent.com/assets/303724/17820344/5dc6d03e-661a-11e6-9ab8-661259822a0e.png)
 ![hoot-save](https://cloud.githubusercontent.com/assets/303724/17820343/5dc41218-661a-11e6-9b25-75c28c945ea1.png)

@@ -1,10 +1,38 @@
-1. upload custom data into hoot
-2. launch tasking manager and pick a task; tasking manager shows overlay with me data
-3. click edit; opens up hoot's id editor, showing the task area; me layer is locked as the primary conflation layer; select your custom data as your secondary layer; hoot stays fixed on the task area, so you can see what overlap your custom data has with it
-4. conflate
-5. review
-6. save: generates a changeset between the conflated layer and the original me data in that task area; resolve any save conflicts experienced inside of id editor with manual edits
-7. update task status in tasking manager
+An initial idea about how the integration between the HOT Tasking Manager, MapEdit, and Hooteanny might occur.
+
+NOTE: Not a lot is known about the internals of the HOT Tasking Manager, so some of the ideas presented here may not end up being feasible.
+
+1. Upload your custom data into Hootenanny that you wish to conflate with MapEdit data.
+
+
+
+2. Launch the Tasking Manager and pick a task.  The Tasking Manager will show the task area with MapEdit data overlayed within.
+
+
+
+3. Begin editing in the task area by launching Hootenanny's iD Editor.  
+** Hoot will ingest the MapEdit data from the task area and show it overlayed within the task area.  
+** The MapEdit layer will be set and locked as the primary conflation layer.  
+** Select your previously uploaded custom data layer as the secondary layer.
+** Hoot's display remains fixed on the task area, regardless of the data loaded, so you can see what overlap your custom data has with the task area.
+
+
+
+4. Conflate the data layers.
+
+
+
+5. Review any matches Hootenanny has flagged and make manual edits to resolve the conflicts.
+
+
+
+6. Save the conflated data back into MapEdit.
+** This generates a changeset which is the difference between the conflated layer and the original MapEdit data within the task area and saves that changeset to MapEdit.  
+** If you encounter any conflicts with MapEdit when saving the data, resolve those conflicts inside Hoot's iD Editor and resubmit the conflated data changeset to MapEdit.
+
+
+
+7. Finally, update your mapping task status in the Tasking Manager.
 
 ------------------------------------------------------
 

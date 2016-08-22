@@ -2,12 +2,12 @@ A POI to building conflation prototype was initially created in 2014 but has not
 
 If you already have a running vagrant instance, you can skip the first two time consuming steps:
 
-* `git clone https://github.com/ngageoint/hootenanny.git hoot` - get the code
-* `cd hoot && git submodule init && git submodule update && vagrant up` - launch your hoot instance (takes awhile)
-* `vagrant ssh` - log into the vagrant instance
-* `cd hoot && source ./SetupEnv.sh && git fetch origin 205 && git checkout 205` - checkout the branch the prototype is on
-* `aclocal && autoconf && autoheader && automake && ./configure -q --with-rnd` - reconfigure branch (this may not be necessary, but won't hurt)
-* `make -sj4` - compile the branch code
-* `make docs` - build the documentation (optional)
-* example conflation command (the extra creator configuration is required b/c PLACES is still the default POI to POI algorithm, however POI to building conflation performs much better with Unifying POI to POI): 
+* get the code: `git clone https://github.com/ngageoint/hootenanny.git hoot`
+* launch your hoot instance (takes awhile): `cd hoot && git submodule init && git submodule update && vagrant up`
+* log into the vagrant instance: `vagrant ssh`
+* checkout the branch the prototype is on: `cd hoot && source ./SetupEnv.sh && git fetch origin 205 && git checkout 205`
+* reconfigure branch (this may not be necessary, but won't hurt): `aclocal && autoconf && autoheader && automake && ./configure -q --with-rnd`
+* compile the prototype branch code: `make -sj4`
+* build the documentation (optional): `make docs`
+* (finally) An example conflation command (the extra creator configuration is required b/c PLACES is still the default POI to POI algorithm, however POI to building conflation performs much better with Unifying POI to POI): 
 `hoot conflate -D match.creators="hoot::BuildingMatchCreator;hoot::ScriptMatchCreator,PoiGeneric.js;hoot::PoiPolygonMatchCreator" -D merger.creators="hoot::BuildingMergerCreator;hoot::ScriptMergerCreator;hoot::PoiPolygonMergerCreator" input1.osm input2.osm output.osm`

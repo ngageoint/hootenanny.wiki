@@ -4,7 +4,8 @@ If you already have a running vagrant instance, you can skip the first two time 
 
 * `git clone https://github.com/ngageoint/hootenanny.git hoot` - get the code
 * `cd hoot && git submodule init && git submodule update && vagrant up` - launch your hoot instance (takes awhile)
-* `git fetch origin 205 && git checkout 205` - checkout branch prototype is on
+* `vagrant ssh`
+* `cd hoot && source ./SetupEnv.sh && git fetch origin 205 && git checkout 205` - checkout branch prototype is on
 * `aclocal && autoconf && autoheader && automake && ./configure -q --with-rnd` - reconfigure branch
 * `make -sj4` - compile the branch code
 * `make docs` - build the documentation (optional)

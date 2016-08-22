@@ -6,7 +6,7 @@ If you already have a running vagrant instance, you can skip the first two time 
 * launch your hoot instance (takes awhile): `cd hoot && git submodule init && git submodule update && vagrant up`
 * log into the vagrant instance: `vagrant ssh`
 * checkout the branch the prototype is on: `cd hoot && touch Vagrant.marker && source ./SetupEnv.sh && git fetch origin 205 && git checkout 205`
-* reconfigure branch (this may not be necessary, but won't hurt): `aclocal && autoconf && autoheader && automake && ./configure -q --with-rnd`
+* reconfigure the prototype branch: `aclocal && autoconf && autoheader && automake && ./configure -q --with-rnd`
 * compile the prototype branch code: `make -sj4`
 * build the documentation (optional): `make docs`
 * An example conflation command (finally): 

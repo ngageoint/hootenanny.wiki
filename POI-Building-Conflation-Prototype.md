@@ -1,6 +1,6 @@
 A POI to building conflation prototype was initially created in 2014 but has not had any additional work done on it until recently (Summer 2016).  Its still officially in the prototype phase and may need further improvements, so for now it can only be accessed from a github feature branch.  It may be merged into the production code relatively soon, but until that time, the instructions below will allow you to use POI to building conflation from the Hootenanny **command line only**.  Enabling it in iD Editor will require additional work, for which github issues will be created.  Documentation can be found in the Algorithms Guide, section 12, after you build the documentation as specified in the steps below.
 
-* `git clone https://github.com/ngageoint/hootenanny.git` - get the code
+* `git clone https://github.com/ngageoint/hootenanny.git hoot` - get the code
 * `cd hoot && git submodule init && git submodule update && vagrant up` - launch your hoot instance (takes awhile)
 * `git checkout 205` - checkout branch prototype is on
 * `aclocal && autoconf && autoheader && automake && ./configure -q --with-rnd` - reconfigure branch

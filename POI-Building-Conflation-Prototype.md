@@ -9,5 +9,7 @@ If you already have a running vagrant instance, you can skip the first two time 
 * reconfigure branch (this may not be necessary, but won't hurt): `aclocal && autoconf && autoheader && automake && ./configure -q --with-rnd`
 * compile the prototype branch code: `make -sj4`
 * build the documentation (optional): `make docs`
-* (finally) An example conflation command (the extra creator configuration is required b/c PLACES is still the default POI to POI algorithm, however POI to building conflation performs much better with Unifying POI to POI): 
+* An example conflation command (finally): 
 `hoot conflate -D match.creators="hoot::BuildingMatchCreator;hoot::ScriptMatchCreator,PoiGeneric.js;hoot::PoiPolygonMatchCreator" -D merger.creators="hoot::BuildingMergerCreator;hoot::ScriptMergerCreator;hoot::PoiPolygonMergerCreator" input1.osm input2.osm output.osm`
+
+Note: The extra creator configuration is required b/c PLACES is still the default POI to POI algorithm, however POI to building conflation performs much better with Unifying POI to POI.

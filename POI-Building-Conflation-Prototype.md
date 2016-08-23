@@ -12,4 +12,4 @@ If you already have a running vagrant instance, you can skip the first two time 
 * An example conflation command (finally): 
 `hoot conflate -D match.creators="hoot::BuildingMatchCreator;hoot::ScriptMatchCreator,PoiGeneric.js;hoot::PoiPolygonMatchCreator" -D merger.creators="hoot::BuildingMergerCreator;hoot::ScriptMergerCreator;hoot::PoiPolygonMergerCreator" input1.osm input2.osm output.osm`
 
-Note: The extra creator configuration is required b/c PLACES is still the default POI to POI algorithm, however POI to building conflation performs much better with Unifying POI to POI.
+Note: The extra creator configuration is required b/c PLACES is still the default POI to POI algorithm, however POI to building conflation performs much better with Unifying POI to POI, which is what it is configured with in these instructions.

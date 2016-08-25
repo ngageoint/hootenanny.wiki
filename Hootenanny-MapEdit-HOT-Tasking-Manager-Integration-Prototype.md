@@ -51,5 +51,46 @@ https://github.com/ngageoint/hootenanny/issues/721
 ![step3](https://cloud.githubusercontent.com/assets/303724/17823015/601d5868-6628-11e6-8c40-0643435a0d5f.png)
 ![step4](https://cloud.githubusercontent.com/assets/303724/17823014/601cc95c-6628-11e6-9b5b-120eb065e1a1.png)
 ![step5](https://cloud.githubusercontent.com/assets/303724/17823018/602128c6-6628-11e6-9d34-602104159773.png)
-![step6](https://cloud.githubusercontent.com/assets/303724/17823016/601ee0e8-6628-11e6-89b3-1e3f26961f1b.png)
+![step6a](https://cloud.githubusercontent.com/assets/303724/17973672/617ae8fa-6ab1-11e6-9290-654fc1eb22d9.png)
+![step6b](https://cloud.githubusercontent.com/assets/303724/17973673/617bdf6c-6ab1-11e6-930f-37d811082417.png)
 ![step7](https://cloud.githubusercontent.com/assets/303724/17823017/602087d6-6628-11e6-9184-7af0922d3eb2.png)
+
+#1
+
+* done
+
+#2
+
+* done; we've already demo'd this in our ME/hot integration (?)
+
+#3
+
+* ui task: need to show the credentials of the logged in me user in the hoot ui
+* ui task: need to investigate how to change the hooks in hot that send the poly overlay, etc. to ME over to sending them to hoot
+* services task: need to trigger the import of ME data in the task area into hoot core when the overlay comes in (could require some core changes too)
+
+#4
+
+* ui task: solve customer data display issues
+* ui task: explicitly show any overlap or lack of overlap between the two datasets; warn if there's no overlap
+
+#5
+
+* done
+
+#6
+
+* ui task: need to pass the user id on the save to the web service
+* ui task: good error handling when there are changeset conflicts (difficult)
+
+#6a
+
+* core task: need to add capability to write an xml changeset(s) directly to me (only sql changeset writing exists right now)
+
+#6b
+
+* core task: need to remove save race condition with customized sql transaction
+
+#7
+
+* done; we've already demo'd this in our ME/hot integration (?)

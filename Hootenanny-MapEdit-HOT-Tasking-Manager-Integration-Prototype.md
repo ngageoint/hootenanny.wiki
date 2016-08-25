@@ -94,3 +94,10 @@ https://github.com/ngageoint/hootenanny/issues/721
 #7
 
 * done; we've already demo'd this in our ME/hot integration (?)
+
+
+##Data Flow Notes
+
+* Its a little counterintuitive that in step #3 we pull the data from MapEdit into hoot and then have iD display it from the hoot database, rather than pulling it from the ME database.  However, the ME data must go into the hoot database in order to be conflated, so if the data is in the hoot database already and we display it from the ME database then we could have two conflicting data sources being prevented to the user.  A downside is that if there is a changeset write conflict when writing data back into MapEdit, to show the conflict data to the user we'd have to pull the entire conflate AOI from ME back into hoot and redisplay...instead of having iD just pull down the conflicting data incrementally based on the current pan location (normal iD operation).
+
+* Step 6a and 6b are separated b/c the writing XML changesets back into ME approach is a simpler workflow, but may have performance implications for larger conflated datasets.  If we use HOT to keep our conflate AOI's small, then this may not end up being an issue.  Hoot already has implemented, however, the capability to write changesets directly with SQL.  This approach is faster than writing XML changesets, but forfeits the optimistic locking of the XML changeset writing approach.  There are conflict checks in place in hoot with this approach, but there are not completely robust.  ngageoint/hootenanny#716 attempts to alleviate this problem.  So, the final solution may end up involving only using step 6a OR 6b and not both of them...not sure yet.

@@ -57,46 +57,45 @@ https://github.com/ngageoint/hootenanny/issues/721
 
 ##TODO:
 
-#1
+Step #1
 
-* done
+* done; already exists in hoot
 
-#2
+Step #2
 
-* done; we've already demo'd this in our ME/hot integration (?)
+* done; we've already demo'd this in our existing ME/HOT integration (right ?)
 
-#3
+Step #3
 
-* ui task: need to show the credentials of the logged in me user in the hoot ui
-* ui task: need to investigate how to change the hooks in hot that send the poly overlay, etc. to ME over to sending them to hoot
-* services task: need to trigger the import of ME data in the task area into hoot core when the overlay comes in (could require some core changes too)
+* ui task todo: need to show the credentials of the logged in me user in the hoot ui
+* ui task todo: need to investigate how to change the hooks in hot that send the poly overlay, etc. to ME over to sending them to hoot
+* services task todo: need to trigger the import of ME data in the task area into hoot core when the overlay comes in (could require some core changes too)
 
-#4
+Step #4
 
-* ui task: solve customer data display issues
-* ui task: explicitly show any overlap or lack of overlap between the two datasets; warn if there's no overlap
+* ui task todo: solve customer data display complaints
+* ui task todo: explicitly show any overlap or lack of overlap between the two datasets; warn if there's no overlap at all or a very small one
 
-#5
+Step #5
 
-* done
+* done; already exists in hoot
 
-#6
+Step #6 (both)
 
-* ui task: need to pass the user id on the save to the web service
-* ui task: good error handling when there are changeset conflicts (difficult)
+* ui task todo: need to pass the user id on the save to the web service
+* ui task todo: good error handling when there are changeset conflicts (may be difficult, since we don't have a direct link to ME to display its data in real time)
 
-#6a
+Step #6a
 
-* core task: need to add capability to write an xml changeset(s) directly to me (only sql changeset writing exists right now)
+* core task todo: need to add capability to write an xml changeset(s) via ME web service (only sql changeset writing to the ME db exists right now)
 
-#6b
+Step #6b
 
-* core task: need to remove save race condition with customized sql transaction
+* core task todo: need to remove save race condition with customized sql transaction
 
-#7
+Step #7
 
-* done; we've already demo'd this in our ME/hot integration (?)
-
+* done; we've already demo'd this in our ME/hot integration (right?)
 
 ##Data Flow Notes
 

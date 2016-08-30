@@ -66,9 +66,9 @@ The tasking for these will fall under https://github.com/ngageoint/hootenanny/is
 
 **Step #2**
 
-* capability exists in NOME; we've already demo'd this in our existing ME/HOT integration
-* **mapedit devops task todo:**  need detailed instructions for hoot develops on how to set up a test ME instance (don't need all the data, though)
-* **mapedit devops task todo:**  need detailed instructions for hoot develops on how to set up a test HOT instance that is integrated with the test ME instance
+* capability already exists in NOME with OOB HOT configured with ME
+* **mapedit devops task todo:**  need detailed instructions for hoot developers on how to set up a test ME instance in a development environment (don't need all the data, though)
+* **mapedit devops task todo:**  need detailed instructions for hoot developers on how to set up a test HOT instance that is integrated with the test ME instance in a development environment
 
 **Step #3**
 
@@ -102,7 +102,7 @@ The tasking for these will fall under https://github.com/ngageoint/hootenanny/is
 
 **Step #7**
 
-* done; we've already demo'd this in our ME/HOT integration
+* done; capability already exists in NOME with OOB HOT configured with ME
 * see tasks from step 1
 
 ##Data Flow Notes

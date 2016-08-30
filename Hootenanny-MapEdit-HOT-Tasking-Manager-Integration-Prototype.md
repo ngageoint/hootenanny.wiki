@@ -66,21 +66,21 @@ The tasking for these will fall under https://github.com/ngageoint/hootenanny/is
 
 **Step #2**
 
-* capability exists in NOME; we've already demo'd this in our existing ME/HOT integration (right ?)
-* mapedit devops todo:  need detailed instructions for hoot develops on how to set up a test ME instance (don't need all the data, though)
-* mapedit devops todo:  need detailed instructions for hoot develops on how to set up a test HOT instance that is integrated with the test ME instance
+* capability exists in NOME; we've already demo'd this in our existing ME/HOT integration
+* **mapedit devops task todo:**  need detailed instructions for hoot develops on how to set up a test ME instance (don't need all the data, though)
+* **mapedit devops task todo:**  need detailed instructions for hoot develops on how to set up a test HOT instance that is integrated with the test ME instance
 
 **Step #3**
 
-* hoot ui task todo: need to show the credentials of the logged in me user in the hoot ui
-* hoot ui task todo: need to investigate how to change the hooks in hot that send the poly overlay, etc. to ME over to sending them to hoot
-* hoot services task todo: need to trigger the import of ME data in the task area into hoot core when the overlay comes in (could require some core changes too)
-* hoot core task todo: the current OSM API db reader is inefficient; improve it
+* **hoot ui task todo:** need to show the credentials of the logged in me user in the hoot ui
+* **hoot ui task todo:** need to investigate how to change the hooks in hot that send the poly overlay, etc. to ME over to sending them to hoot
+* **hoot services task todo:** need to trigger the import of ME data in the task area into hoot core when the overlay comes in (could require some core changes too)
+* **hoot core task todo:** the current OSM API db reader is inefficient; improve it
 
 **Step #4**
 
-* hoot ui task todo: solve customer data display complaints
-* hoot ui task todo: explicitly show any overlap or lack of overlap between the two datasets; warn if there's no overlap at all or a very small one
+* **hoot ui task todo:** solve customer data display complaints
+* **hoot ui task todo:** explicitly show any overlap or lack of overlap between the two datasets; warn if there's no overlap at all or a very small one
 
 **Step #5**
 
@@ -88,21 +88,21 @@ The tasking for these will fall under https://github.com/ngageoint/hootenanny/is
 
 **Step #6 (both)**
 
-* hoot ui task todo: need to pass the user id on the save to the web service
-* hoot services task todo: need to pass the user id correctly to the core
-* hoot ui task todo: good error handling when there are changeset conflicts (may be difficult, since we don't have a direct link to ME to display its data in real time)
+* **hoot ui task todo:** need to pass the user id on the save to the web service
+* **hoot services task todo:** need to pass the user id correctly to the core
+* **hoot ui task todo:** good error handling when there are changeset conflicts (may be difficult, since we don't have a direct link to ME to display its data in real time)
 
 **Step #6a**
 
-* hoot core task todo: need to add capability to write an xml changeset(s) via ME web service (only sql changeset writing to the ME db exists right now)
+* **hoot core task todo:** need to add capability to write an xml changeset(s) via ME web service (only sql changeset writing to the ME db exists right now)
 
 **Step #6b**
 
-* hoot core task todo: need to remove save race condition with customized sql transaction
+* **hoot core task todo:** need to remove save race condition with customized sql transaction
 
 **Step #7**
 
-* done; we've already demo'd this in our ME/hot integration (right?)
+* done; we've already demo'd this in our ME/HOT integration
 * see tasks from step 1
 
 ##Data Flow Notes

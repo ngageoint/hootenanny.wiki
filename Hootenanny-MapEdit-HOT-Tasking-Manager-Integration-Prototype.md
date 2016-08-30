@@ -2,7 +2,8 @@ This is an initial idea about how the integration between the HOT Tasking Manage
 
 **NOTE:** Not a lot is known yet about the internals of the HOT Tasking Manager code, so some of the ideas presented here may not end up being feasible.  We may have to try some of them out before we actually know.
 
-https://github.com/ngageoint/hootenanny/issues/721
+High Level Goals: https://github.com/ngageoint/hootenanny/issues/721
+Tasking: https://github.com/ngageoint/hootenanny/issues/1011
 
 #Description
 
@@ -57,45 +58,52 @@ https://github.com/ngageoint/hootenanny/issues/721
 
 ##TODO:
 
-Step #1
+The tasking for these will fall under https://github.com/ngageoint/hootenanny/issues/1011.
 
-* done; already exists in hoot
+**Step #1**
 
-Step #2
+* done; capability already exists in hoot
 
-* done; we've already demo'd this in our existing ME/HOT integration (right ?)
+**Step #2**
 
-Step #3
+* capability exists in NOME; we've already demo'd this in our existing ME/HOT integration (right ?)
+* mapedit devops todo:  need detailed instructions for hoot develops on how to set up a test ME instance (don't need all the data, though)
+* mapedit devops todo:  need detailed instructions for hoot develops on how to set up a test HOT instance that is integrated with the test ME instance
 
-* ui task todo: need to show the credentials of the logged in me user in the hoot ui
-* ui task todo: need to investigate how to change the hooks in hot that send the poly overlay, etc. to ME over to sending them to hoot
-* services task todo: need to trigger the import of ME data in the task area into hoot core when the overlay comes in (could require some core changes too)
+**Step #3**
 
-Step #4
+* hoot ui task todo: need to show the credentials of the logged in me user in the hoot ui
+* hoot ui task todo: need to investigate how to change the hooks in hot that send the poly overlay, etc. to ME over to sending them to hoot
+* hoot services task todo: need to trigger the import of ME data in the task area into hoot core when the overlay comes in (could require some core changes too)
+* hoot core task todo: the current OSM API db reader is inefficient; improve it
 
-* ui task todo: solve customer data display complaints
-* ui task todo: explicitly show any overlap or lack of overlap between the two datasets; warn if there's no overlap at all or a very small one
+**Step #4**
 
-Step #5
+* hoot ui task todo: solve customer data display complaints
+* hoot ui task todo: explicitly show any overlap or lack of overlap between the two datasets; warn if there's no overlap at all or a very small one
 
-* done; already exists in hoot
+**Step #5**
 
-Step #6 (both)
+* done; capability already exists in hoot
 
-* ui task todo: need to pass the user id on the save to the web service
-* ui task todo: good error handling when there are changeset conflicts (may be difficult, since we don't have a direct link to ME to display its data in real time)
+**Step #6 (both)**
 
-Step #6a
+* hoot ui task todo: need to pass the user id on the save to the web service
+* hoot services task todo: need to pass the user id correctly to the core
+* hoot ui task todo: good error handling when there are changeset conflicts (may be difficult, since we don't have a direct link to ME to display its data in real time)
 
-* core task todo: need to add capability to write an xml changeset(s) via ME web service (only sql changeset writing to the ME db exists right now)
+**Step #6a**
 
-Step #6b
+* hoot core task todo: need to add capability to write an xml changeset(s) via ME web service (only sql changeset writing to the ME db exists right now)
 
-* core task todo: need to remove save race condition with customized sql transaction
+**Step #6b**
 
-Step #7
+* hoot core task todo: need to remove save race condition with customized sql transaction
+
+**Step #7**
 
 * done; we've already demo'd this in our ME/hot integration (right?)
+* see tasks from step 1
 
 ##Data Flow Notes
 

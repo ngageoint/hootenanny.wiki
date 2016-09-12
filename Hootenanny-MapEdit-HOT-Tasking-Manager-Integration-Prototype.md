@@ -21,11 +21,19 @@ Tasking: https://github.com/ngageoint/hootenanny/issues/1011
 ![hot-task-selected-2](https://cloud.githubusercontent.com/assets/303724/17820349/5dd1edac-661a-11e6-92c0-aa35a2c2b893.png)
 
 ###3) Begin editing in the task area by launching Hootenanny's iD Editor.  
-* We'll have a dropdown option available for "Hootenanny iD Editor". (**ACTION ITEM:** [679](https://github.com/ngageoint/hootenanny/issues/679))
-* Hoot will auto-ingest the MapEdit data from the task area and show it overlayed within the task area (use your imagination, I didn't draw the task area on the hoot iD image). (**ACTION ITEM:** [672](https://github.com/ngageoint/hootenanny/issues/672))  
+* We'll have a dropdown option available for "Hootenanny iD Editor". (**ACTION ITEM:** [679](https://github.com/ngageoint/hootenanny/issues-ui/679))
+* Hoot will auto-ingest the MapEdit data from the task area and show it overlayed within the task area (use your imagination, I didn't draw the task area on the hoot iD image). (**ACTION ITEM:** [680](https://github.com/ngageoint/hootenanny/issues-ui/680))  
 * The MapEdit layer will be set and locked as the primary conflation layer.  
 * Select your previously uploaded custom data layer as the secondary layer.
+* UI will show overlap (or lack thereof) between input datasets and warn if there is none. (**ACTION ITEM:** [672](https://github.com/ngageoint/hootenanny-ui/issues/672))  
 * Hoot's display remains fixed on the task area, regardless of the data loaded, so you can see what overlap your custom data has with the task area (use your imagination...not shown in pic). 
+
+Other Action Items:
+* [678](https://github.com/ngageoint/hootenanny-ui/issues/678)
+* [683](https://github.com/ngageoint/hootenanny-ui/issues/683)
+* [1016](https://github.com/ngageoint/hootenanny/issues/1016)
+* [769](https://github.com/ngageoint/hootenanny/issues/769)
+
 
 ![hot-start-mapping-2](https://cloud.githubusercontent.com/assets/303724/17820347/5dc96a60-661a-11e6-9513-b8b33d9459d9.png)
 ![hoot-conflate](https://cloud.githubusercontent.com/assets/303724/17820342/5dc0bf8c-661a-11e6-9fcd-f45cebc6ec37.png)

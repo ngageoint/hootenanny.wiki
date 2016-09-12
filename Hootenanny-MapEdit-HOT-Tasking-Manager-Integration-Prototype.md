@@ -32,24 +32,28 @@ Other Action Items:
 * [678](https://github.com/ngageoint/hootenanny-ui/issues/678)
 * [683](https://github.com/ngageoint/hootenanny-ui/issues/683)
 * [1016](https://github.com/ngageoint/hootenanny/issues/1016)
-* [769](https://github.com/ngageoint/hootenanny/issues/769)
-
 
 ![hot-start-mapping-2](https://cloud.githubusercontent.com/assets/303724/17820347/5dc96a60-661a-11e6-9513-b8b33d9459d9.png)
 ![hoot-conflate](https://cloud.githubusercontent.com/assets/303724/17820342/5dc0bf8c-661a-11e6-9fcd-f45cebc6ec37.png)
 
 ###4) Conflate the data layers.
-**ACTION ITEM:** [671](https://github.com/ngageoint/hootenanny/issues/671)
+**ACTION ITEMS:** 
+* [671](https://github.com/ngageoint/hootenanny/issues/671)
+* [769](https://github.com/ngageoint/hootenanny/issues/769)
+* [869](https://github.com/ngageoint/hootenanny/issues/869)
 
 ###5) Review any matches Hootenanny has flagged, make manual edits to resolve the conflicts, and finish the conflation job.
 
 ![hoot-review](https://cloud.githubusercontent.com/assets/303724/17820344/5dc6d03e-661a-11e6-9ab8-661259822a0e.png)
 ![hoot-save](https://cloud.githubusercontent.com/assets/303724/17820343/5dc41218-661a-11e6-9b25-75c28c945ea1.png)
 
-###6) Save the conflated data back into MapEdit. (**ACTION ITEM:** [684](https://github.com/ngageoint/hootenanny/issues/684))
+###6) Save the conflated data back into MapEdit. 
 * This generates a changeset which is the difference between the conflated layer and the original MapEdit data within the task area and saves that changeset to MapEdit.  
 * If the conflated data ends up being very large, despite picking a smaller task area, we'll have to write multiple changesets through the MapEdit web service.  If that is too slow, then it can be done directly with SQL, which is how MapEdit conflation currently works within Hoot (it might end up being an either/or type of thing).
 * If you encounter any conflicts with MapEdit when saving the data, resolve those conflicts inside Hoot's iD Editor and resubmit the conflated data changeset to MapEdit. (**ACTION ITEM:** [682](https://github.com/ngageoint/hootenanny/issues/682))
+**ACTION ITEMS:** 
+* [684](https://github.com/ngageoint/hootenanny-ui/issues/684)
+* [716](https://github.com/ngageoint/hootenanny/issues/716)
 
 ![hoot-save-alt-2](https://cloud.githubusercontent.com/assets/303724/17820346/5dc916e6-661a-11e6-8e71-8545166e5115.png)
 

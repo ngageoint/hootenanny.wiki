@@ -14,31 +14,34 @@ Tasking: https://github.com/ngageoint/hootenanny/issues/1011
 
 ###2) Log into MapEdit, launch the Tasking Manager, and pick a task.  After launching, the Tasking Manager will show the task area with MapEdit data overlayed within.
 
+**ACTION ITEM:** [1013](https://github.com/ngageoint/hootenanny/issues/1013)
+
 ![me-osm-login-2](https://cloud.githubusercontent.com/assets/303724/17820348/5dcfddbe-661a-11e6-9d26-fd5692e82c46.png)
 ![hot-initial-2](https://cloud.githubusercontent.com/assets/303724/17820345/5dc6e59c-661a-11e6-9fc7-32941118f632.png)
 ![hot-task-selected-2](https://cloud.githubusercontent.com/assets/303724/17820349/5dd1edac-661a-11e6-92c0-aa35a2c2b893.png)
 
 ###3) Begin editing in the task area by launching Hootenanny's iD Editor.  
-* We'll have a dropdown option available for "Hootenanny iD Editor".
-* Hoot will auto-ingest the MapEdit data from the task area and show it overlayed within the task area (use your imagination, I didn't draw the task area on the hoot iD image).  
+* We'll have a dropdown option available for "Hootenanny iD Editor". (**ACTION ITEM:** [679](https://github.com/ngageoint/hootenanny/issues/679))
+* Hoot will auto-ingest the MapEdit data from the task area and show it overlayed within the task area (use your imagination, I didn't draw the task area on the hoot iD image). (**ACTION ITEM:** [672](https://github.com/ngageoint/hootenanny/issues/672))  
 * The MapEdit layer will be set and locked as the primary conflation layer.  
 * Select your previously uploaded custom data layer as the secondary layer.
-* Hoot's display remains fixed on the task area, regardless of the data loaded, so you can see what overlap your custom data has with the task area (use your imagination...not shown in pic).
+* Hoot's display remains fixed on the task area, regardless of the data loaded, so you can see what overlap your custom data has with the task area (use your imagination...not shown in pic). 
 
 ![hot-start-mapping-2](https://cloud.githubusercontent.com/assets/303724/17820347/5dc96a60-661a-11e6-9513-b8b33d9459d9.png)
 ![hoot-conflate](https://cloud.githubusercontent.com/assets/303724/17820342/5dc0bf8c-661a-11e6-9fcd-f45cebc6ec37.png)
 
 ###4) Conflate the data layers.
+**ACTION ITEM:** [671](https://github.com/ngageoint/hootenanny/issues/671)
 
 ###5) Review any matches Hootenanny has flagged, make manual edits to resolve the conflicts, and finish the conflation job.
 
 ![hoot-review](https://cloud.githubusercontent.com/assets/303724/17820344/5dc6d03e-661a-11e6-9ab8-661259822a0e.png)
 ![hoot-save](https://cloud.githubusercontent.com/assets/303724/17820343/5dc41218-661a-11e6-9b25-75c28c945ea1.png)
 
-###6) Save the conflated data back into MapEdit.
+###6) Save the conflated data back into MapEdit. (**ACTION ITEM:** [684](https://github.com/ngageoint/hootenanny/issues/684))
 * This generates a changeset which is the difference between the conflated layer and the original MapEdit data within the task area and saves that changeset to MapEdit.  
 * If the conflated data ends up being very large, despite picking a smaller task area, we'll have to write multiple changesets through the MapEdit web service.  If that is too slow, then it can be done directly with SQL, which is how MapEdit conflation currently works within Hoot (it might end up being an either/or type of thing).
-* If you encounter any conflicts with MapEdit when saving the data, resolve those conflicts inside Hoot's iD Editor and resubmit the conflated data changeset to MapEdit.
+* If you encounter any conflicts with MapEdit when saving the data, resolve those conflicts inside Hoot's iD Editor and resubmit the conflated data changeset to MapEdit. (**ACTION ITEM:** [682](https://github.com/ngageoint/hootenanny/issues/682))
 
 ![hoot-save-alt-2](https://cloud.githubusercontent.com/assets/303724/17820346/5dc916e6-661a-11e6-8e71-8545166e5115.png)
 

@@ -74,55 +74,6 @@ Other Action Items:
 ![step6b](https://cloud.githubusercontent.com/assets/6191659/18487627/f429d096-79c3-11e6-8ce6-460a41cef421.png)
 ![step7](https://cloud.githubusercontent.com/assets/6191659/18487626/f4244aa4-79c3-11e6-8483-b6886ba35cc7.png)
 
-##TODO:
-
-The tasking for these will fall under https://github.com/ngageoint/hootenanny/issues/1011.
-
-**Step #1**
-
-* done; capability already exists in hoot
-
-**Step #2**
-
-* capability already exists in NOME with OOB HOT configured with ME
-* **mapedit devops task todo:**  need a test ME instance (might not need the full database); I don't think we'll need to make ME changes for this, so won't actually need the code deployed to the development environment.
-* **hoot devops task todo:**  HOT dev test env integrated with hoot build as an option; I believe we'll have to customize our own version of HOT for this, so likely will need to deploy the code in our development environment.
-
-**Step #3**
-
-* **hoot ui task todo:** need to show the credentials of the logged in me user in the hoot ui
-* **hoot ui task todo:** need to investigate how to change the hooks in hot that send the poly overlay, etc. to ME over to sending them to hoot
-* **hoot services task todo:** need to trigger the import of ME data in the task area into hoot core when the overlay comes in (could require some core changes too)
-* **hoot core task todo:** the current OSM API db reader is inefficient; improve it
-
-**Step #4**
-
-* **hoot ui task todo:** solve customer data display complaints
-* **hoot ui task todo:** explicitly show any overlap or lack of overlap between the two datasets; warn if there's no overlap at all or a very small one
-
-**Step #5**
-
-* done; capability already exists in hoot
-
-**Step #6 (both)**
-
-* **hoot ui task todo:** need to pass the user id on the save to the web service
-* **hoot services task todo:** need to pass the user id correctly to the core
-* **hoot ui task todo:** good error handling when there are changeset conflicts (may be difficult, since we don't have a direct link to ME to display its data in real time)
-
-**Step #6a**
-
-* **hoot core task todo:** need to add capability to write an xml changeset(s) via ME web service (only sql changeset writing to the ME db exists right now)
-
-**Step #6b**
-
-* **hoot core task todo:** need to remove save race condition with customized sql transaction
-
-**Step #7**
-
-* done; capability already exists in NOME with OOB HOT configured with ME
-* see tasks from step 1
-
 ##Data Flow Notes
 
 * Its a little counterintuitive that in step #3 we pull the data from MapEdit into hoot and then have iD display it from the hoot database, rather than pulling it from the ME database.  However, the ME data must go into the hoot database in order to be conflated, so if the data is in the hoot database already and we display it from the ME database then we could have two conflicting data sources being prevented to the user.  A downside is that if there is a changeset write conflict when writing data back into MapEdit, to show the conflict data to the user we'd have to pull the entire conflate AOI from ME back into hoot and redisplay...instead of having iD just pull down the conflicting data incrementally based on the current pan location (normal iD operation).

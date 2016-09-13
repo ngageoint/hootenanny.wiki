@@ -61,16 +61,18 @@ Other Action Items:
 
 ![hot-update-task](https://cloud.githubusercontent.com/assets/303724/17823822/959d24ba-662c-11e6-8af1-cd69df8c503d.png)
 
-#(Ugly) Data Flow Diagrams
+#Updated Data Flow and Context Diagrams
 
-![step1](https://cloud.githubusercontent.com/assets/303724/17823012/6010812e-6628-11e6-9587-ff78c5d45d90.png)
-![step2](https://cloud.githubusercontent.com/assets/303724/17823013/6018c1e0-6628-11e6-8341-827308ca720d.png)
-![step3](https://cloud.githubusercontent.com/assets/303724/17823015/601d5868-6628-11e6-8c40-0643435a0d5f.png)
-![step4](https://cloud.githubusercontent.com/assets/303724/17823014/601cc95c-6628-11e6-9b5b-120eb065e1a1.png)
-![step5](https://cloud.githubusercontent.com/assets/303724/17823018/602128c6-6628-11e6-9d34-602104159773.png)
-![step6a](https://cloud.githubusercontent.com/assets/303724/17973672/617ae8fa-6ab1-11e6-9290-654fc1eb22d9.png)
-![step6b](https://cloud.githubusercontent.com/assets/303724/17973673/617bdf6c-6ab1-11e6-930f-37d811082417.png)
-![step7](https://cloud.githubusercontent.com/assets/303724/17823017/602087d6-6628-11e6-9184-7af0922d3eb2.png)
+
+
+![step1](https://cloud.githubusercontent.com/assets/6191659/18487620/f3fd346e-79c3-11e6-960c-2eb90053bcf0.png)
+![step2](https://cloud.githubusercontent.com/assets/6191659/18487621/f41418f0-79c3-11e6-8d51-b3a6c085b4fd.png)
+![step3](https://cloud.githubusercontent.com/assets/6191659/18487625/f41cb816-79c3-11e6-8ee2-fcebfaf5a84a.png)
+![step4](https://cloud.githubusercontent.com/assets/6191659/18487622/f41a1778-79c3-11e6-827c-e522ce8734dc.png)
+![step5](https://cloud.githubusercontent.com/assets/6191659/18487623/f41a2dd0-79c3-11e6-8e7a-4d94d751a6cf.png)
+![step6a](https://cloud.githubusercontent.com/assets/6191659/18487624/f41a74fc-79c3-11e6-858a-1da4d85647b5.png)
+![step6b](https://cloud.githubusercontent.com/assets/6191659/18487627/f429d096-79c3-11e6-8ce6-460a41cef421.png)
+![step7](https://cloud.githubusercontent.com/assets/6191659/18487626/f4244aa4-79c3-11e6-8483-b6886ba35cc7.png)
 
 ##TODO:
 

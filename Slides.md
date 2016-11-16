@@ -1,1 +1,1 @@
-TODO
+Below are slide presentations made over the last several years.  Much (but not all) of the information is available in a more detailed format within the Hootenanny Algorithms and User Guides available with each release.  However, the slide presentations are sometimes a more manageable way to introduce a Hootenanny capability to a new user.  Be aware of the presentation dates when reading the slides.  The Algorithms and User Guides will always have the latest Hootenanny information and take precedence over these slides as far as accuracy is concerned.

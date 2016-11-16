@@ -4,6 +4,8 @@ Below are slide presentations made over the last several years.  Much (but not a
 
 [Hootenanny - Building Conflation 2014-08-19.pptx](https://github.com/ngageoint/hootenanny/files/595244/Hootenanny.-.Building.Conflation.2014-08-19.pptx)
 
+[Hootenanny - Business Logic 2014-02-10.pptx](https://github.com/ngageoint/hootenanny/files/595297/Hootenanny.-.Business.Logic.2014-02-10.pptx)
+
 [Hootenanny - Conflation Quality Assurance 2016-11-16.pptx](https://github.com/ngageoint/hootenanny/files/595270/Hootenanny.-.Conflation.Quality.Assurance.2016-11-16.pptx)
 
 [Hootenanny - Manual Matching 9-13-16.pptx](https://github.com/ngageoint/hootenanny/files/595245/Hootenanny.-.Manual.Matching.9-13-16.pptx)

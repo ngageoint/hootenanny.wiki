@@ -14,6 +14,8 @@ Below are Hootenanny slide presentations made over the last several years.  Much
 
 [Hootenanny - Network Based Conflation - 2016-06-20.pptx](https://github.com/ngageoint/hootenanny/files/595248/Hootenanny.-.Network.Based.Conflation.-.2016-06-20.pptx)
 
+[PERTY_Report_final.docx](https://github.com/ngageoint/hootenanny/files/609196/PERTY_Report_final.docx)
+
 [Hootenanny - POI to Polygon 2016-11-15.pptx](https://github.com/ngageoint/hootenanny/files/607197/Hootenanny.-.POI.to.Polygon.2016-11-15.pptx)
 
 [Hootenanny - Research 2014-02-26.pptx](https://github.com/ngageoint/hootenanny/files/595249/Hootenanny.-.Research.2014-02-26.pptx)

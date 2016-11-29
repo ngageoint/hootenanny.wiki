@@ -8,7 +8,7 @@ Below are Hootenanny slide presentations and docs presented over the last severa
 
 [Hootenanny - Business Logic 2014-02-10.pptx](https://github.com/ngageoint/hootenanny/files/595297/Hootenanny.-.Business.Logic.2014-02-10.pptx)
 
-[Hootenanny-Conflation-Quality-Assurance-v2-11-15-16.pptx](https://github.com/ngageoint/hootenanny/files/620043/Hootenanny-Conflation-Quality-Assurance-v2-11-15-16.pptx)
+[Hootenanny - Conflation Quality Assurance v2-11-15-16.pptx](https://github.com/ngageoint/hootenanny/files/620043/Hootenanny-Conflation-Quality-Assurance-v2-11-15-16.pptx)
 
 [Hootenanny - Manual Matching 9-13-16.pptx](https://github.com/ngageoint/hootenanny/files/595245/Hootenanny.-.Manual.Matching.9-13-16.pptx)
 

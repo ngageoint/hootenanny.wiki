@@ -1,10 +1,10 @@
+**Current Status: https://github.com/ngageoint/hootenanny/issues/1011**
+
 This is an initial idea about how the integration between the HOT Tasking Manager, MapEdit, and Hootenanny might occur.
 
 **NOTE:** Not a lot is known yet about the internals of the HOT Tasking Manager code, so some of the ideas presented here may not end up being feasible.  We may have to try some of them out before we actually know.
 
-High Level Goals: https://github.com/ngageoint/hootenanny/issues/721
-
-Tasking: https://github.com/ngageoint/hootenanny/issues/1011
+~~High Level Goals: https://github.com/ngageoint/hootenanny/issues/721~~
 
 #Description
 

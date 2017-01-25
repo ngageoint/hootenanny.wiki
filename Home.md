@@ -5,7 +5,7 @@ _We merge maps. Yeee-Haw!_
 _Hootenanny_: 
 
 1. a gathering at which folksingers entertain often with the audience joining in
-2. The Potluck/OSM map conflation project
+2. The MapEdit/OSM map conflation project
 
 _Conflation_: 
 

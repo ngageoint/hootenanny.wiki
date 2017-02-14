@@ -32,9 +32,6 @@ Below are Hootenanny slide presentations and docs presented over the last severa
 
 [Hootenanny - Unifying POI Conflation 2015-08-07B.pptx](https://github.com/ngageoint/hootenanny/files/595255/Hootenanny.-.Unifying.POI.Conflation.2015-08-07B.pptx)
 
-[Hootenanny - Conflation and Quality Assurance 2016-12-12]
-(https://github.com/ngageoint/hootenanny/files/650388/Hootenanny-Conflation-Quality-Assurance-v2-11-15-16.pptx)
-
 # Papers
 
 [2013 Evaluating conflation methods using uncertainty modeling.pdf](https://github.com/ngageoint/hootenanny/files/609201/2013.Evaluating.conflation.methods.using.uncertainty.modeling.pdf)

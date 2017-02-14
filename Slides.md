@@ -30,7 +30,7 @@ Below are Hootenanny slide presentations and docs presented over the last severa
 
 [Hootenanny - Training 2015-10-23.pptx](https://github.com/ngageoint/hootenanny/files/595254/Hootenanny.-.Training.2015-10-23.pptx)
 
-[Hootenanny - Unifying POI Conflation 2015-08-07B.pptx](https://github.com/ngageoint/hootenanny/files/595255/Hootenanny.-.Unifying.POI.Conflation.2015-08-07B.pptx)
+[Hootenanny - POI Conflation 2015-08-07B.pptx](https://github.com/ngageoint/hootenanny/files/595255/Hootenanny.-.Unifying.POI.Conflation.2015-08-07B.pptx)
 
 # Papers
 

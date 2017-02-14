@@ -16,7 +16,9 @@ Below are Hootenanny slide presentations and docs presented over the last severa
 
 [Hootenanny - Network Based Conflation - 2016-06-20.pptx](https://github.com/ngageoint/hootenanny/files/595248/Hootenanny.-.Network.Based.Conflation.-.2016-06-20.pptx)
 
-[Hootenanny - POI to Polygon 2016-11-15.pptx](https://github.com/ngageoint/hootenanny/files/607197/Hootenanny.-.POI.to.Polygon.2016-11-15.pptx)
+[Hootenanny - POI Conflation 2015-08-07B.pptx](https://github.com/ngageoint/hootenanny/files/595255/Hootenanny.-.Unifying.POI.Conflation.2015-08-07B.pptx)
+
+[Hootenanny - POI to Polygon Conflation 2016-11-15.pptx](https://github.com/ngageoint/hootenanny/files/607197/Hootenanny.-.POI.to.Polygon.2016-11-15.pptx)
 
 [Hootenanny - Research 2014-02-26.pptx](https://github.com/ngageoint/hootenanny/files/595249/Hootenanny.-.Research.2014-02-26.pptx)
 
@@ -29,8 +31,6 @@ Below are Hootenanny slide presentations and docs presented over the last severa
 [Hootenanny - Tag Merging 2013-11-21B.pptx](https://github.com/ngageoint/hootenanny/files/595252/Hootenanny.-.Tag.Merging.2013-11-21B.pptx)
 
 [Hootenanny - Training 2015-10-23.pptx](https://github.com/ngageoint/hootenanny/files/595254/Hootenanny.-.Training.2015-10-23.pptx)
-
-[Hootenanny - POI Conflation 2015-08-07B.pptx](https://github.com/ngageoint/hootenanny/files/595255/Hootenanny.-.Unifying.POI.Conflation.2015-08-07B.pptx)
 
 # Papers
 

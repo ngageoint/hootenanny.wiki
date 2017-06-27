@@ -20,8 +20,6 @@ Below are Hootenanny slide presentations and docs presented over the last severa
 
 [Hootenanny - POI to Polygon Conflation 2016-11-15.pptx](https://github.com/ngageoint/hootenanny/files/607197/Hootenanny.-.POI.to.Polygon.2016-11-15.pptx)
 
-[Hootenanny - POI to Polygon (short) 2016-11-15.pptx](https://github.com/ngageoint/hootenanny/files/864519/Hootenanny-POI-to-Polygon-short-2016-11-15.pptx)
-
 [Hootenanny - Research 2014-02-26.pptx](https://github.com/ngageoint/hootenanny/files/595249/Hootenanny.-.Research.2014-02-26.pptx)
 
 [Hootenanny - Review Text 2015-08-12C.pptx](https://github.com/ngageoint/hootenanny/files/595251/Hootenanny.-.Review.Text.2015-08-12C.pptx)

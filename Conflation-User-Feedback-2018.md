@@ -1,5 +1,7 @@
 This a summary of issues raised in the VGI repo.
 
+[This issue](https://github.com/ngageoint/hootenanny/issues/2078) contains actionable related conflation modification tasks.
+
 **Sources:**
 
 - [feedback list](https://digitalglobe.atlassian.net/wiki/spaces/NOME/pages/119275546/Hootenanny+Feedback+List)

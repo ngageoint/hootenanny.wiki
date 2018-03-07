@@ -1,3 +1,5 @@
+This a summary of issues raised in the VGI repo.
+
 **Sources:**
 
 - [feedback list](https://digitalglobe.atlassian.net/wiki/spaces/NOME/pages/119275546/Hootenanny+Feedback+List)

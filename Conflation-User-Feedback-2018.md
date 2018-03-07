@@ -1,4 +1,4 @@
-This a summary of issues raised in the VGI repo.
+This a summary of issues raised in the [VGI repo](https://github.com/DigitalGlobe/VGI-team-repo).
 
 [This issue](https://github.com/ngageoint/hootenanny/issues/2078) contains actionable related conflation modification tasks.
 

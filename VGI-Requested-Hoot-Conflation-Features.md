@@ -1,4 +1,4 @@
-UI Option Name | Enabled By Default | Conflation Type | Description | VGI | Hoot | PR | Completed | Released | Verified | Note
+Name | Enabled By Default | Conflation Type | Description | VGI | Hoot | PR | Completed | Released | Verified | Note
 ------------ | ------------ | ------------  | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------
 Review If Matched Types | no | POI to Polygon | [description](https://github.com/ngageoint/hootenanny/issues/1410#issuecomment-368062749) | [402](https://github.com/DigitalGlobe/VGI-team-repo/issues/402) | [1410](https://github.com/ngageoint/hootenanny/issues/1410) | [1505](https://github.com/ngageoint/hootenanny/pull/1505) | 4/11/17 | 0.2.33 | no | critical bug fixed in 0.2.39
  Ignore Type If Name Present | no | POI to POI | [description](https://github.com/ngageoint/hootenanny/issues/1409#issuecomment-368063185) | [402](https://github.com/DigitalGlobe/VGI-team-repo/issues/402) | [1409](https://github.com/ngageoint/hootenanny/issues/1409) | [1506](https://github.com/ngageoint/hootenanny/pull/1506) | 4/12/17 | 0.2.33 | no

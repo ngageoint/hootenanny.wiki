@@ -1,4 +1,4 @@
-A summary of all Hootenanny conflation features requested by VGI since Spring 2017.
+A summary of Hootenanny conflation features requested by VGI since Spring 2017.
 
 Name | In UI | Enabled By Default | Conflation Type | Description | VGI | Hoot | PR | Completed | Released | Verified | Note
 ------------ | ----------- | ------------ | ------------  | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------

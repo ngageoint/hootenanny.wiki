@@ -87,4 +87,4 @@ This a summary of conflation related items found in the [VGI repo](https://githu
   - [issue](https://github.com/DigitalGlobe/VGI-team-repo/issues/1193)
   - [write up](https://docs.google.com/presentation/d/1AU94Dyot8-HR4fhQfi5PmApb0p8k6qeK2qTPxmGct34/edit#slide=id.g3491ea1dba_1_80)
   - input data
-    - ??
+    - see slides

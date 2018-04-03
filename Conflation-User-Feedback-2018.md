@@ -23,6 +23,9 @@ This a summary of conflation related items found in the [VGI repo](https://githu
 
 - **[Nk poi/poly](https://github.com/DigitalGlobe/VGI-team-repo/issues/1110)**
   - [write up](https://github.com/DigitalGlobe/VGI-team-repo/files/1462578/BuildingConflation_POI_POLY_Testing.pptx)
+  - Hoot issues
+    - [2104](https://github.com/ngageoint/hootenanny/issues/2104)
+    - [2105](https://github.com/ngageoint/hootenanny/issues/2105)
   - input data
     - [MapEdit_BuildingAreas_Reference](https://github.com/DigitalGlobe/VGI-team-repo/files/1647678/MapEdit_BuildingAreas_Reference.zip)
     - [MGCP_Building_Points_Polys](https://github.com/DigitalGlobe/VGI-team-repo/files/1647677/MGCP_Building_Points_Polys.zip)

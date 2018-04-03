@@ -7,6 +7,7 @@ This a summary of conflation related items found in the [VGI repo](https://githu
 - [feedback list](https://digitalglobe.atlassian.net/wiki/spaces/NOME/pages/119275546/Hootenanny+Feedback+List)
 - [workflow eval](https://digitalglobe.atlassian.net/wiki/spaces/NOME/pages/108658827/Hootenanny+Workflow+Evaluation+Feedback+page)
 - [VGI repo](https://github.com/DigitalGlobe/VGI-team-repo)
+- [main NOME](https://nome.vgihub.geointservices.io/)
 - [VGI hoot instance](https://hootenanny.vgihub.geointservices.io/hootenanny-id/#background=Bing)
 
 **Scenarios:**

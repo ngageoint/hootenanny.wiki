@@ -29,7 +29,8 @@ This a summary of conflation related items found in the [VGI repo](https://githu
 - **[Kabul Poi/Poly](https://github.com/DigitalGlobe/VGI-team-repo/issues/1352)**
   - [write up](https://github.com/DigitalGlobe/VGI-team-repo/files/1786941/Kabul_POItoPoly_Review.pptx)
   - input data
-    - ??
+    - [ref](https://github.com/DigitalGlobe/VGI-team-repo/files/1782960/ORNL_KabulPOI.zip)
+    - sec = ME buildings
 - **[Port au Prince Poi/Poly](https://github.com/DigitalGlobe/VGI-team-repo/issues/1193)**
   - [write up](https://docs.google.com/presentation/d/1AU94Dyot8-HR4fhQfi5PmApb0p8k6qeK2qTPxmGct34/edit#slide=id.g3491ea1dba_1_80)
   - [Hoot issue](https://github.com/ngageoint/hootenanny/issues/2229)

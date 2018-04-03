@@ -26,8 +26,7 @@ This a summary of conflation related items found in the [VGI repo](https://githu
   - input data
     - [MapEdit_BuildingAreas_Reference](https://github.com/DigitalGlobe/VGI-team-repo/files/1647678/MapEdit_BuildingAreas_Reference.zip)
     - [MGCP_Building_Points_Polys](https://github.com/DigitalGlobe/VGI-team-repo/files/1647677/MGCP_Building_Points_Polys.zip)
-- **Kabul Poi/Poly**
-  - [issue](https://github.com/DigitalGlobe/VGI-team-repo/issues/1352)
+- **[Kabul Poi/Poly](https://github.com/DigitalGlobe/VGI-team-repo/issues/1352)**
   - [write up](https://github.com/DigitalGlobe/VGI-team-repo/files/1786941/Kabul_POItoPoly_Review.pptx)
   - input data
     - ??

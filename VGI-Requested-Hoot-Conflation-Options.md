@@ -14,16 +14,16 @@ Keep More Complex Geometry When Auto Merging | yes | yes | Building | [descripti
 
 Related:
 
-#2035 - area to area
-#684 - rubber sheet error message
-rubbersheeting on network by default
-#2227 - building merging service
-#2228 - poi/poly review description
-#2335 - poi/poly auto-merge
-#2134 - poi/poly note field
-#2322 - poi/poly address contradictions
-#2333 - poi/poly review reduction
-poi/poly keep closest match only
-implicit tagging
-mismatching config options
+* #2035 - area to area
+* #684 - rubber sheet error message
+* rubbersheeting on network by default
+* #2227 - building merging service
+* #2228 - poi/poly review description
+* #2335 - poi/poly auto-merge
+* #2134 - poi/poly note field
+* #2322 - poi/poly address contradictions
+* #2333 - poi/poly review reduction
+* poi/poly keep closest match only
+* implicit tagging
+* mismatching config options
 

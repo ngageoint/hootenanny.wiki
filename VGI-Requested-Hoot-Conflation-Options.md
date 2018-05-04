@@ -11,3 +11,19 @@ Add Review Tags To Individual Features | yes | no | N/A (under General Options) 
 Review Multi-Use Buildings | yes | no | POI to Polygon | [description](https://github.com/ngageoint/hootenanny/pull/2174#issuecomment-366807670) | [483](https://github.com/DigitalGlobe/VGI-team-repo/issues/483) | [2163](https://github.com/ngageoint/hootenanny/issues/2163) | [2174](https://github.com/ngageoint/hootenanny/pull/2174) | 2/20/18 | 0.2.39 | no
 Auto Network Rubber Sheeting | yes | yes | Road | [description](https://github.com/DigitalGlobe/VGI-team-repo/issues/1209#issuecomment-368935341) | [1209](https://github.com/DigitalGlobe/VGI-team-repo/issues/1209) | [684](https://github.com/ngageoint/hootenanny/issues/684) | [2148](https://github.com/ngageoint/hootenanny/pull/2148) | 2/28/18 | 0.2.39 | no
 Keep More Complex Geometry When Auto Merging | yes | yes | Building | [description](https://github.com/ngageoint/hootenanny/issues/2226#issuecomment-373060144) | [1282](https://github.com/DigitalGlobe/VGI-team-repo/issues/1282) | [2226](https://github.com/ngageoint/hootenanny/issues/2226) | [2251](https://github.com/ngageoint/hootenanny/pull/2251) | 3/19/18 | pending | no
+
+Related:
+
+#2035 - area to area
+#684 - rubber sheet error message
+rubbersheeting on network by default
+#2227 - building merging service
+#2228 - poi/poly review description
+#2335 - poi/poly auto-merge
+#2134 - poi/poly note field
+#2322 - poi/poly address contradictions
+#2333 - poi/poly review reduction
+poi/poly keep closest match only
+implicit tagging
+mismatching config options
+

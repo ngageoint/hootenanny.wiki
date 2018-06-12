@@ -22,7 +22,13 @@ https://taginfo.openstreetmap.org/
 * power=transformer - A static device for stepping up or down electric voltage by inductive coupling between its windings. Large power transformers are typically located inside substations
 * power=switch - A device which allows operators to power up & down lines and transformer in substations or outside.
 
-Power line summary (as I understand it so far):
+Additional info: 
+
+https://en.wikipedia.org/wiki/Overhead_power_line
+http://www.science.smith.edu/~jcardell/Courses/EGR220/ElecPwr_HSW.html
+https://www.quora.com/What-is-a-basic-difference-in-single-and-double-circuit-power-transmission-line
+
+## Power line summary (as I understand it so far):
 
 * A power line can carry multiple physical cables (and usually does to support higher voltages).  
 * The power line may be made up of multiple circuits (carrying the same voltage?), which helps with maintenance.
@@ -31,12 +37,6 @@ Power line summary (as I understand it so far):
 * Substations step up the voltage from the power plant for long transmission and then smaller substations or transformers step it down for home use.  
 * For overhead cables, step down occurs with transformers on the pole.  For underground cables, step down occurs with transformers on the ground.
 * Underground cable is more costly and, therefore, less common the overhead lines.
-
-Additional info: 
-
-https://en.wikipedia.org/wiki/Overhead_power_line
-http://www.science.smith.edu/~jcardell/Courses/EGR220/ElecPwr_HSW.html
-https://www.quora.com/What-is-a-basic-difference-in-single-and-double-circuit-power-transmission-line
 
 # Status
 

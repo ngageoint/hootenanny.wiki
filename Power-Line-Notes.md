@@ -26,6 +26,7 @@ Additional info:
 
 https://en.wikipedia.org/wiki/Overhead_power_line
 http://www.science.smith.edu/~jcardell/Courses/EGR220/ElecPwr_HSW.html
+https://www.quora.com/What-is-a-basic-difference-in-single-and-double-circuit-power-transmission-line
 
 # Status
 

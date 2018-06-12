@@ -22,7 +22,10 @@ https://taginfo.openstreetmap.org/
 * power=transformer - A static device for stepping up or down electric voltage by inductive coupling between its windings. Large power transformers are typically located inside substations
 * power=switch - A device which allows operators to power up & down lines and transformer in substations or outside.
 
-Additional info: https://en.wikipedia.org/wiki/Overhead_power_line
+Additional info: 
+
+https://en.wikipedia.org/wiki/Overhead_power_line
+http://www.science.smith.edu/~jcardell/Courses/EGR220/ElecPwr_HSW.html
 
 # Status
 

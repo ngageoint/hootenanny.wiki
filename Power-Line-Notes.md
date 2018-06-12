@@ -1,0 +1,21 @@
+# Definitions
+
+* cables - Number of electrically separated power-carrying conductors in a power line
+* circuits - Number of electrical circuits in a power line or cable connection
+* frequency
+* location
+* power=line - High-voltage power lines used for power transmission, supported by towers/pylons, or in some places or situations, by poles
+* power=cable - An insulated cable carrying power, such as transmission or distribution cables under roads and sea cables. Opposite of uninsulated power=line.
+* power=minor_line - Lines forming the distribution grid (100-120/220-240 to about 45 kV), usually carried by single poles.
+* voltage
+* wires - Number of wires per power cable. "single" (1), "double" (2), "triple" (3) or "quad" (4).
+
+* line=bay?, line=busbar?, line=substation?
+* power=insulator - Power insulator linking a power line to a support
+* power=pole - A single (often wooden or concrete) pole carrying low voltage, medium voltage, or high voltage lines (usually of the subtransmission level, up to 161,000 volts). Usually composed of the pole itself and cross-arms, or only the pole, with insulators placed on the pole itself.
+* power=tower - For towers or pylons carrying high voltage electricity cables. Normally constructed from steel latticework.
+* power=generator - A '''device''' converting kind of power to another.
+* power=substation - A place to step up and down voltage and transform power to suit transmission or distribution needs over a network
+* power=portal - Power supporting structure composed of vertical legs with cables between them attached to a horizontal crossarm
+* power=transformer - A static device for stepping up or down electric voltage by inductive coupling between its windings. Large power transformers are typically located inside substations
+* power=switch - A device which allows operators to power up & down lines and transformer in substations or outside.

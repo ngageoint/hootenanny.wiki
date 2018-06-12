@@ -28,7 +28,7 @@ https://en.wikipedia.org/wiki/Overhead_power_line
 http://www.science.smith.edu/~jcardell/Courses/EGR220/ElecPwr_HSW.html
 https://www.quora.com/What-is-a-basic-difference-in-single-and-double-circuit-power-transmission-line
 
-## Power line summary (as I understand it so far):
+## Summary (as I understand it so far):
 
 * A power line can carry multiple physical cables (and usually does to support higher voltages).  
 * The power line may be made up of multiple circuits (carrying the same voltage?), which helps with maintenance.

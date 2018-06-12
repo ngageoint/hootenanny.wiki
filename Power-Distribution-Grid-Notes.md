@@ -4,12 +4,12 @@ https://taginfo.openstreetmap.org/
 
 * cables - Number of electrically separated power-carrying conductors in a power line
 * circuits - Number of electrical circuits in a power line or cable connection
-* frequency
-* location
+* frequency - wouldn't this always be 120hz?
+* location - overhead or underground
 * power=line - High-voltage power lines used for power transmission, supported by towers/pylons, or in some places or situations, by poles
 * power=cable - An insulated cable carrying power, such as transmission or distribution cables under roads and sea cables. Opposite of uninsulated power=line.
 * power=minor_line - Lines forming the distribution grid (100-120/220-240 to about 45 kV), usually carried by single poles.
-* voltage
+* voltage - range from 10's of kV to 100's of kV
 * wires - Number of wires per power cable. "single" (1), "double" (2), "triple" (3) or "quad" (4).
 
 * line=bay?, line=busbar?, line=substation?

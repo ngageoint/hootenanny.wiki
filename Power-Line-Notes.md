@@ -1,5 +1,7 @@
 # Definitions
 
+https://taginfo.openstreetmap.org/
+
 * cables - Number of electrically separated power-carrying conductors in a power line
 * circuits - Number of electrical circuits in a power line or cable connection
 * frequency
@@ -19,3 +21,5 @@
 * power=portal - Power supporting structure composed of vertical legs with cables between them attached to a horizontal crossarm
 * power=transformer - A static device for stepping up or down electric voltage by inductive coupling between its windings. Large power transformers are typically located inside substations
 * power=switch - A device which allows operators to power up & down lines and transformer in substations or outside.
+
+Additional info: https://en.wikipedia.org/wiki/Overhead_power_line

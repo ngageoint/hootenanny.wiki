@@ -23,3 +23,20 @@ https://taginfo.openstreetmap.org/
 * power=switch - A device which allows operators to power up & down lines and transformer in substations or outside.
 
 Additional info: https://en.wikipedia.org/wiki/Overhead_power_line
+
+# Status
+
+* energy dot info - Construction, Existing, Planned
+* ca gov - Closed, Operational, Proposed
+* eia - IN SERVICE, INACTIVE, NOT AVAILABLE, PROPOSED, UNDER CONST
+
+Standardized to:
+* closed
+* construction
+* existing
+* operational
+* not available
+* planned
+* proposed
+
+Will drop status=planned and status=proposed before manual matching

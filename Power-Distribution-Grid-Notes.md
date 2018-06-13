@@ -4,7 +4,7 @@ https://taginfo.openstreetmap.org/
 
 * cables - Number of electrically separated power-carrying conductors in a power line
 * circuits - Number of electrical circuits in a power line or cable connection
-* frequency - wouldn't this always be 120hz?
+* frequency - wouldn't this always be 120hz? (have seen some with 60hz)
 * location - overhead or underground
 * power=line - High-voltage power lines used for power transmission, supported by towers/pylons, or in some places or situations, by poles
 * power=cable - An insulated cable carrying power, such as transmission or distribution cables under roads and sea cables. Opposite of uninsulated power=line.

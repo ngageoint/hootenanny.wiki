@@ -2,6 +2,8 @@
 
 https://taginfo.openstreetmap.org/
 
+## Directly related to power lines
+
 * cables - Number of electrically separated power-carrying conductors in a power line
 * circuits - Number of electrical circuits in a power line or cable connection
 * frequency - wouldn't this always be 120hz? (have seen some with 60hz)
@@ -12,15 +14,27 @@ https://taginfo.openstreetmap.org/
 * voltage - range from 10's of kV to 100's of kV
 * wires - Number of wires per power cable. "single" (1), "double" (2), "triple" (3) or "quad" (4).
 
-* line=bay?, line=busbar?, line=substation?
-* power=insulator - Power insulator linking a power line to a support
+## Somewhat important for identifying power lines
+
+* power=converter - A device to convert power between alternative and direct current often, but not only, over high voltage networks
 * power=pole - A single (often wooden or concrete) pole carrying low voltage, medium voltage, or high voltage lines (usually of the subtransmission level, up to 161,000 volts). Usually composed of the pole itself and cross-arms, or only the pole, with insulators placed on the pole itself.
 * power=tower - For towers or pylons carrying high voltage electricity cables. Normally constructed from steel latticework.
 * power=generator - A '''device''' converting kind of power to another.
 * power=substation - A place to step up and down voltage and transform power to suit transmission or distribution needs over a network
+
+## Less important for identifying power lines
+
 * power=portal - Power supporting structure composed of vertical legs with cables between them attached to a horizontal crossarm
 * power=transformer - A static device for stepping up or down electric voltage by inductive coupling between its windings. Large power transformers are typically located inside substations
 * power=switch - A device which allows operators to power up & down lines and transformer in substations or outside.
+* power=busbar - Lesser used tag for busbars within a switchyard
+* power=plant - Places where power (electricity, heat, cold water, biogas...) is produced with power=generator help.
+* power=catenary_mast - catenary mast supporting system of overhead wires used to supply electricity to electrically powered vehicle equipped with a pantograph
+* power=cable_distribution_cabinet
+* power=terminal - A power terminal ends an overhead power line on a building, as for connecting it to an indoor substation for instance
+* power=compensator - A static power device used to ensure power quality and network resilience.
+* line=bay?, line=busbar?, line=substation?
+* power=insulator - Power insulator linking a power line to a support
 
 Additional info: 
 

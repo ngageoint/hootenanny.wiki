@@ -1,7 +1,7 @@
 # Definitions
 
-https://wiki.openstreetmap.org/wiki/Power
-https://taginfo.openstreetmap.org/
+* https://wiki.openstreetmap.org/wiki/Power
+* https://taginfo.openstreetmap.org/
 
 ## Directly related to power lines
 

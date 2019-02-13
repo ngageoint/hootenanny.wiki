@@ -1,3 +1,1 @@
-_We merge maps. Yeee-Haw!_
-
-https://github.com/ngageoint/hootenanny/blob/master/README.md
+_We [merge maps](https://github.com/ngageoint/hootenanny/blob/master/README.md). Yeee-Haw!_

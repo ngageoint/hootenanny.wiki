@@ -18,6 +18,8 @@ Below are Hootenanny slide presentations and docs presented over the last severa
 
 [POI Conflation 2015-08-07B.pptx](https://github.com/ngageoint/hootenanny/files/595255/Hootenanny.-.Unifying.POI.Conflation.2015-08-07B.pptx)
 
+[POI Implicit Type Tagging Based on Name - 121417](https://github.com/ngageoint/hootenanny/files/2984974/Hootenanny.POI.Implicit.Type.Tagging.Based.on.Name.-.121417.pdf)
+
 [POI to Polygon Conflation 2016-11-15.pptx](https://github.com/ngageoint/hootenanny/files/607197/Hootenanny.-.POI.to.Polygon.2016-11-15.pptx)
 
 [Research 2014-02-26.pptx](https://github.com/ngageoint/hootenanny/files/595249/Hootenanny.-.Research.2014-02-26.pptx)
@@ -32,9 +34,11 @@ Below are Hootenanny slide presentations and docs presented over the last severa
 
 [Training 2015-10-23.pptx](https://github.com/ngageoint/hootenanny/files/595254/Hootenanny.-.Training.2015-10-23.pptx)
 
-# Selected Overviews
+# Update Overviews
 
+[Hootenanny Conflation Updates First Quarter-ish 2018](https://github.com/ngageoint/hootenanny/files/2984972/Hootenanny.Conflation.Updates.First.Quarter-ish.2018.-.Brandon.Witham.pdf)
 
+[Hootenanny Core Software Updates Summer 2018](https://github.com/ngageoint/hootenanny/files/2984973/Hootenanny.Core.Software.Updates.Summer.2018.-.Brandon.Witham.1.pdf)
 
 # Papers
 

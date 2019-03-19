@@ -4,6 +4,8 @@ Below are Hootenanny slide presentations and docs presented over the last severa
 
 [Alpha Shape 2013-03-07.pptx](https://github.com/ngageoint/hootenanny/files/595246/Hootenanny.-.Alpha.Shape.2013-03-07.pptx)
 
+[Attribute Conflation - 3-20-19.pdf](https://github.com/ngageoint/hootenanny/files/2985321/Attribute.Conflation.-.3-20-19.pdf)
+
 [Building Conflation 2014-08-19.pptx](https://github.com/ngageoint/hootenanny/files/595244/Hootenanny.-.Building.Conflation.2014-08-19.pptx)
 
 [Business Logic 2014-02-10.pptx](https://github.com/ngageoint/hootenanny/files/595297/Hootenanny.-.Business.Logic.2014-02-10.pptx)

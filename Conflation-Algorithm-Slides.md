@@ -47,3 +47,5 @@ Below are Hootenanny slide presentations and docs presented over the last severa
 [2013 Evaluating conflation methods using uncertainty modeling.pdf](https://github.com/ngageoint/hootenanny/files/609201/2013.Evaluating.conflation.methods.using.uncertainty.modeling.pdf)
 
 [PERTY_Report_final.docx](https://github.com/ngageoint/hootenanny/files/609196/PERTY_Report_final.docx)
+
+[Alpha Shapes - a Survey](files/2010-B-01-AlphaShapes.pdf)

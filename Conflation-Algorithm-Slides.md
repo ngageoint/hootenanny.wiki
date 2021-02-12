@@ -36,12 +36,6 @@ Below are Hootenanny slide presentations and docs presented over the last severa
 
 [Training 2015-10-23.pptx](https://github.com/ngageoint/hootenanny/files/595254/Hootenanny.-.Training.2015-10-23.pptx)
 
-# Update Overviews
-
-[Hootenanny Conflation Updates First Quarter-ish 2018](https://github.com/ngageoint/hootenanny/files/2984972/Hootenanny.Conflation.Updates.First.Quarter-ish.2018.-.Brandon.Witham.pdf)
-
-[Hootenanny Core Software Updates Summer 2018](https://github.com/ngageoint/hootenanny/files/2984973/Hootenanny.Core.Software.Updates.Summer.2018.-.Brandon.Witham.1.pdf)
-
 # Papers
 
 [2013 Evaluating conflation methods using uncertainty modeling.pdf](https://github.com/ngageoint/hootenanny/files/609201/2013.Evaluating.conflation.methods.using.uncertainty.modeling.pdf)

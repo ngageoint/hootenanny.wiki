@@ -89,6 +89,6 @@ mkdir /usr/src/hoot/
 6. run the following commands and confirm the hootenanny-autostart package is found
 ```
 yum clean all
-yum make cache
+yum makecache
 yum info hootenanny-autostart
 ```

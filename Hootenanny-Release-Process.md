@@ -5,6 +5,7 @@
 * Jenkins Account
 * .gpu data
 * OSM account
+* software packages: make, docker, vagrant, git
 
 ### C2S Account and AWS Keys
 The release process conducts RPM installs of the Hootenanny source code on a EC2 instance. Therefore, the user installing the RPMs will need a C2S account with EC2 and S3 privileges. A C2S account for unclassified and classified (govcloud) can be provided by Tim O'leary and AWS keys are generated using [gimme-aws-creds](https://github.com/Nike-Inc/gimme-aws-creds).
@@ -33,11 +34,11 @@ The are a number of jenkins jobs that must have succeed before building the RPMs
 **classified Jenkins Instance**
 <BR>[hoot-tests](http://18.253.233.67:8080/job/hoot-test/)
 
-
 ## Release Process
 1. Confirm with Hootenanny team that the source code master branch is in a good state to cut a release tag
 1. Check that the Jenkins jobs have successfully passed
-1. Build the RPMs. Documentation on how to do so can be found [here](https://github.com/ngageoint/hootenanny-rpms/blob/master/docs/release.md). If issues occur when building the RPMs reach out to Seth Putnam or Justin Bronn
+1. After confirming Jenkins jobs passed cut a tag from the master branch. Use [this]() as a template to fill out the tag data. Before clicking publish release, toggle the check box that this tag is a pre-release.
+1. Build the RPMs. Documentation on how to do so can be found [here](https://github.com/ngageoint/hootenanny-rpms/blob/master/docs/release.md). Go up to step 4 on this page. If issues occur when building the RPMs reach out to Seth Putnam or Justin Bronn
 1. [Create an EC2 instance](https://github.com/ngageoint/hootenanny/wiki/_new#create-ec2-instance)
 1. [Provision the instance to install the built RPMs](https://github.com/ngageoint/hootenanny/wiki/_new#provision-ec2-instance)
 1. Install the RPMs on the EC2 instance `yum -y install hootenanny-autostart`
@@ -45,6 +46,10 @@ The are a number of jenkins jobs that must have succeed before building the RPMs
 1. Restart the Tomcat service `systemctl restart tomcat`
 1. Go to the hootenanny landing page and confirm you can login using OSM credentials
 1. Perform the smoke test using the documentation and alert the hootenanny team of success or failures
+1. After smoke test passes continue on the [RPM build documentation](https://github.com/ngageoint/hootenanny-rpms/blob/master/docs/release.md) at step 5. Note: signing RPMs require a password shared among co-workers. That password can be obtained by Seth Putnam.
+1. Inform Hootenanny team the RPMs have been signed and uploaded to S3
+1. Upload the hootenanny source tar to the release page on github. The tar is generated from step 2 in the [RPM build documentation](https://github.com/ngageoint/hootenanny-rpms/blob/master/docs/release.md)
+1. Edit the release page, toggle that it's not a pre-release and click 'publish release'
 
 #### Create EC2 Instance
 1. log into C2S
@@ -55,8 +60,35 @@ The are a number of jenkins jobs that must have succeed before building the RPMs
 1. select network 'nome-dev' then click 'Next: add storage'
 1. change Size (GiB) to 40 then click 'Next: add tags'
 1. add tags (Name: hootenanny-release-candidate-[version], user: [person doing smoke test], env: testing, group: hootenanny) then click 'Next: Configure Security Group'
-1. Select security group that grants access to user doing the smoke test and person provisioning the EC2 instance then click 'Review and Launch'
-1. Review instance details and after confirming the correct details click 'Launch'
+1. select security group that grants access to user doing the smoke test and person provisioning the EC2 instance then click 'Review and Launch'
+1. review instance details and after confirming the correct details click 'Launch'
 1. select a ssh key the user that provisions the EC2 instance holds then click 'launch instance'
 
 #### Provision EC2 Instance
+1. ssh to the created EC2 instance `ssh -i [key] centos@[public ip address]`
+1. run the following commands in order
+```
+sudo su
+yum -y install epel-release & yum -y update
+yum -y install createrepo vim wget
+cd /etc/yum.repos.d/
+wget https://hoot-repo.s3.amazonaws.com/el7/pgdg95.repo
+wget https://hoot-repo.s3.amazonaws.com/el7/deps/release/hoot-deps.repo
+cat <<EOF > hoot.repo
+[hoot]
+name = Hootenanny RPMs
+baseurl = file:///usr/src/hoot
+enabled = 1
+gpgcheck = 0
+EOF
+mkdir /usr/src/hoot/
+```
+3. locally scp built rpms to the EC2 instance `scp -i [key] centos@[public ip address]:/tmp/`
+4. on the EC2 machine move the built rpms to the /usr/src/hoot directory `sudo mv /tmp/hoot*.rpm /usr/src/hoot/`
+5. create the repository metadata `cd /usr/src/hoot && createrepo .`
+6. run the following commands and confirm the hootenanny-autostart package is found
+```
+yum clean all
+yum make cache fast
+yum info hootenanny-autostart
+```

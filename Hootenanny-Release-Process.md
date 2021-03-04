@@ -47,5 +47,16 @@ The are a number of jenkins jobs that must have succeed before building the RPMs
 1. Perform the smoke test using the documentation and alert the hootenanny team of success or failures
 
 #### Create EC2 Instance
+1. log into C2S
+1. select EC2 microservice
+1. click 'Launch Instance'
+1. select AMI 'ami-06cf02a98a61f9f5e' under the Community AMIs tab
+1. select instance size m5.2xlarge
+1. select network 'nome-dev' then click 'Next: add storage'
+1. change Size (GiB) to 40 then click 'Next: add tags'
+1. add tags (Name: hootenanny-release-candidate-[version], user: [person doing smoke test], env: testing, group: hootenanny) then click 'Next: Configure Security Group'
+1. Select security group that grants access to user doing the smoke test and person provisioning the EC2 instance then click 'Review and Launch'
+1. Review instance details and after confirming the correct details click 'Launch'
+1. select a ssh key the user that provisions the EC2 instance holds then click 'launch instance'
 
 #### Provision EC2 Instance

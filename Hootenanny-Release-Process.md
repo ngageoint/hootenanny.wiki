@@ -39,8 +39,8 @@ The are a number of jenkins jobs that must have succeed before building the RPMs
 1. Check that the Jenkins jobs have successfully passed
 1. After confirming Jenkins jobs passed cut a tag from the master branch. Use [this]() as a template to fill out the tag data. Before clicking publish release, toggle the check box that this tag is a pre-release.
 1. Build the RPMs. Documentation on how to do so can be found [here](https://github.com/ngageoint/hootenanny-rpms/blob/master/docs/release.md). Go up to step 4 on this page. If issues occur when building the RPMs reach out to Seth Putnam or Justin Bronn
-1. [Create an EC2 instance](https://github.com/ngageoint/hootenanny/wiki/_new#create-ec2-instance)
-1. [Provision the instance to install the built RPMs](https://github.com/ngageoint/hootenanny/wiki/_new#provision-ec2-instance)
+1. [Create an EC2 instance](https://github.com/ngageoint/hootenanny/wiki/#create-ec2-instance)
+1. [Provision the instance to install the built RPMs](https://github.com/ngageoint/hootenanny/wiki/Hootenanny-Release-Process#provision-ec2-instance)
 1. Install the RPMs on the EC2 instance `yum -y install hootenanny-autostart`
 1. Update Tomcat8 hoot-services.conf file installed from the RPMs `sed -i 's,oauthRedirectURL=http://localhost:8080/login.html,oauthRedirectURL=http://[EC2 public ip]:8080/hootenanny-id/login.html,' /var/lib/tomcat8/webapps/hoot-services/WEB-INF/classes/conf/hoot-services.conf`
 1. Restart the Tomcat service `systemctl restart tomcat`

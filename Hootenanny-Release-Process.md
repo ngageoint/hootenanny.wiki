@@ -43,7 +43,7 @@ The are a number of jenkins jobs that must have succeed before building the RPMs
 1. Provision the instance to install the built RPMs (shown below)
 1. Install the RPMs on the EC2 instance `yum -y install hootenanny-autostart`
 1. Update Tomcat8 hoot-services.conf file installed from the RPMs `sed -i 's,oauthRedirectURL=http://localhost:8080/login.html,oauthRedirectURL=http://[EC2 public ip]:8080/hootenanny-id/login.html,' /var/lib/tomcat8/webapps/hoot-services/WEB-INF/classes/conf/hoot-services.conf`
-1. Restart the Tomcat service `systemctl restart tomcat`
+1. Restart the Tomcat service `systemctl restart tomcat8`
 1. Go to the hootenanny landing page and confirm you can login using OSM credentials `http://[EC2 public ip]:8080/hootenanny-id/login.html`
 1. Perform the smoke test using the documentation and alert the hootenanny team of success or failures
 1. After smoke test passes continue on the [RPM build documentation](https://github.com/ngageoint/hootenanny-rpms/blob/master/docs/release.md) at step 5. Note: signing RPMs require a password shared among co-workers. That password can be obtained by Seth Putnam.

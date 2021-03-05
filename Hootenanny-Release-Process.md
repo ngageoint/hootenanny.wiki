@@ -27,8 +27,8 @@ The are a number of jenkins jobs that must have succeed before building the RPMs
 
 **unclassified Jenkins Instance**
 <BR>[Hootenanny](http://34.200.183.197:8080/job/Hootenanny/)
-<BR>[Hootenanny-rpms](http://34.200.183.197::8080/job/Hootenanny-rpms/)
-<BR>[Hootenanny-ui](http://34.200.183.197::8080/job/hootenanny-ui/)
+<BR>[Hootenanny-rpms](http://34.200.183.197:8080/job/Hootenanny-rpms/)
+<BR>[Hootenanny-ui](http://34.200.183.197:8080/job/hootenanny-ui/)
 <BR>[hootenanny_valgrind](http://34.200.183.197:8080/job/hootenanny_valgrind/)
 
 **classified Jenkins Instance**

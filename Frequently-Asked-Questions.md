@@ -1,24 +1,19 @@
 
 **Q: Does Hootenanny require any specialized training or expert knowledge to use?**
 
-You do not need to know anything necessarily about GIS or conflation to use the software but some background on openstreetmap, Topographic Data Store (TDS), Multinational Geospatial Co-Production Program (MGCP) or other supported data schemas is typically needed to fully understand the data lifecycle within Hootenanny. It is also important background for users i.e. data stewards, to know the source data and how they are derived (automatic feature extraction, heads-up digitizing, etc..) since conflation processes will assume they are appropriate datasets to merge.
+You do not need to know anything necessarily about GIS or conflation to use the software but some background on Openstreetmap is typically needed to fully understand the data lifecycle within Hootenanny. Knowledge of Topographic Data Store (TDS), Multinational Geospatial Co-Production Program (MGCP) or other supported data schemas may also be helpful. 
+
+It is also important background for users i.e. data stewards, to know the source data and how they are derived (automatic feature extraction, heads-up digitizing, etc..) since conflation processes will assume they are appropriate datasets to merge.
+
 In general, the Hootenanny UI is designed with ease of use in mind but more technical knowledge will certainly be useful for interpreting the results of a conflation output.
-
-**Q: Does Hootenanny support the ability to allow for custom user hot keys, for production purposes?**
-
-Yes this can be done since we use hot keys for a number of custom operations. Users would need to create their own forked version to develop from in order to modify or add new user hot keys.
-
-**Q: Describe how Hootenanny ingests, conflates and exports against the TDS schema?**
-
-Hootenanny currently supports Topographic Data Store (TDS) versions 6.1 and 4.0 schema definitions. To ingest TDS data simply select the appropriate TDS translation version you wish to use.  Since all data is stored in the same database structure, no modifications will occur except for those that occur when merging features during conflation.  Once conflated, users can select to either export to the same TDS schema or pick an alternative translation such as MGCP or OSM.  Other currently unsupported schemas such as NAS can be added to Hootenanny with additional development.
 
 **Q: Please describe Hootenanny's ability to conflate attributes from non-authoritative sources into authoritative source layers where authoritative attribution is missing.** 
 
 Hootenanny supports tag merging from non-authoritative into authoritative but it is not specific to cases where attribution is absent.   
   
-**Q: Please describe Hootenanny's multiuser handling of a dataset? How does Hootenanny handle re-integrating the chunks and edge matching?** 
+**Q: Please describe Hootenanny's multi-user handling of a dataset? How does Hootenanny handle re-integrating the chunks and edge matching?** 
 
-Hootenanny is designed to handle discrete conflation tasks and generate a set of reviews that can be queued out to multiple users with access to the same server instance.  We recognize the complexities associated with having multiple work cells that are then merged back into a central environment however we do not require re-integration of that data against a master file since the conflation occurs at the input dataset level only.
+Hootenanny is designed to handle discrete conflation tasks and generate a set of reviews that can be queued out to multiple users with access to the same server instance. Hootenanny may be used with [Tasking Manager](https://tasks.hotosm.org/) to handle multiple work cells that are merged back into a central environment.
 
 **Q: How does Hootenanny handle matching datasets of different scale, example 100k to 500k?** 
 
@@ -42,7 +37,7 @@ Hootenanny does all processing using an enhanced version of the OSM schema (http
   
 **Q: Does Hootenanny allow users to specify work areas i.e. "Active Region" for focused conflation within AOI.**
 
-Hootenanny uses the entire layer as conflation inputs however it is possible within the UI to “clip” a region using either a defined bounding box or visible map extent to generate  a new input that is a subset of the original input dataset.  However that said, it is possible to implement a new function that could run the conflation using a user-defined bounding box rather than the entire layer but it would require additional development and familiarity with both the core/services and iD Editor code base. 
+Hootenanny uses the entire layer as conflation inputs however it is possible within the UI to “clip” a region using either a defined bounding box or visible map extent to generate  a new input that is a subset of the original input dataset.
  
 **Q: Describe the ability to report on change detection from pre-conflated to post-conflated datasets**
 
@@ -50,7 +45,15 @@ Statistics are generated from a given conflation of two datasets.  We have busin
 
 **Q: Describe the ability to prevent unmatched data from shifting during output of final product?**
 
-There can be very very minor shifts in the output format due to projection, but that is usually well below the 9th decimal place. See sections 15 & 16 in the algorithms document for additional background on this.
+There can be very very minor shifts in the output format due to projection, but that is usually well below the 9th decimal place. See the Algorithms document for additional background on this.
+
+**Q: Describe how Hootenanny ingests, conflates and exports against the TDS schema?**
+
+Hootenanny supports the Topographic Data Store (TDS) schema (see the [translations directory](https://github.com/ngageoint/hootenanny/tree/master/translations) for versions). To ingest TDS data, simply select the appropriate TDS translation version you wish to use.  Since all data is stored in the same database structure, no modifications will occur except for those that occur when merging features during conflation.  Once conflated, users can select to either export to the same TDS schema or pick an alternative translation such as MGCP or OSM.  Other currently unsupported schemas such as NAS can be added to Hootenanny with additional development.
+
+**Q: Does Hootenanny support the ability to allow for custom user hot keys, for production purposes?**
+
+Yes, this can be done since we use hot keys for a number of custom operations. Users would need to create their own forked version to develop from in order to modify or add new user hot keys.
 
 **Q: Is there an ability to work in the SDE environment?**
 
@@ -76,9 +79,9 @@ Its based on a subset of the public OSM database v0.6, available on openstreetma
 
 **Q: Can Hooteannny write data to a standard OSM database?**
 
-Yes it can.  See the user documentation for details.
+Yes it can. Either via Rails Port of CGIMap (production) or directly to the database via SQL (testing purposes only). See the User documentation for details.
 
-**Q: How can I customize the Hootenanny OSM database for personal use?**
+**Q: How can I customize the Hootenanny OSM API database for personal use?**
 
 Hootenanny uses [liquibase](http://www.liquibase.org/) changesets to manage its OSM database.  To customize the database, you can write your own changesets to be applied after the Hootenanny changesets are applied.
 
@@ -92,6 +95,4 @@ No, Hootenanny uses JavaScript translation files internally to translate data.  
 
 **Q: Does the Hootenanny OSM database use PostGIS?**
 
-The Hootenanny OSM database does not use PostGIS.  Both the WFS and rendering databases do use PostGIS, however.
-
-
+The Hootenanny OSM database does not use PostGIS.
